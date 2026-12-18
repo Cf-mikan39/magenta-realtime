@@ -1,6 +1,6 @@
 ![Web UI overview](docs/images/webui.png)
 
-[▶ Watch the introduction video — MRT2 for Linux (MP4, 2:04)](docs/video/MRT2_for_Linux_紹介動画.mp4)
+https://github.com/user-attachments/assets/fa141fe6-14d1-406f-a83e-b5e5b9ebe7a5
 
 # Magenta RealTime 2 — Linux Web UI & Visual Music Control
 
