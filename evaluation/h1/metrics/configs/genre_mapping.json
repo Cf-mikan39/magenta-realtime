@@ -1,0 +1,630 @@
+{
+  "schema": 1,
+  "train_metadata_sha": "2d6ea827955cd18d1d6ef96115aa919ae9254a2d77e9dbace8c076191d8df84c",
+  "classes": [
+    "60s",
+    "70s",
+    "80s",
+    "90s",
+    "acidjazz",
+    "alternative",
+    "alternativerock",
+    "ambient",
+    "atmospheric",
+    "blues",
+    "bluesrock",
+    "bossanova",
+    "breakbeat",
+    "celtic",
+    "chanson",
+    "chillout",
+    "choir",
+    "classical",
+    "classicrock",
+    "club",
+    "contemporary",
+    "country",
+    "dance",
+    "darkambient",
+    "darkwave",
+    "deephouse",
+    "disco",
+    "downtempo",
+    "drumnbass",
+    "dub",
+    "dubstep",
+    "easylistening",
+    "edm",
+    "electronic",
+    "electronica",
+    "electropop",
+    "ethno",
+    "eurodance",
+    "experimental",
+    "folk",
+    "funk",
+    "fusion",
+    "groove",
+    "grunge",
+    "hard",
+    "hardrock",
+    "hiphop",
+    "house",
+    "idm",
+    "improvisation",
+    "indie",
+    "industrial",
+    "instrumentalpop",
+    "instrumentalrock",
+    "jazz",
+    "jazzfusion",
+    "latin",
+    "lounge",
+    "medieval",
+    "metal",
+    "minimal",
+    "newage",
+    "newwave",
+    "orchestral",
+    "pop",
+    "popfolk",
+    "poprock",
+    "postrock",
+    "progressive",
+    "psychedelic",
+    "punkrock",
+    "rap",
+    "reggae",
+    "rnb",
+    "rock",
+    "rocknroll",
+    "singersongwriter",
+    "soul",
+    "soundtrack",
+    "swing",
+    "symphonic",
+    "synthpop",
+    "techno",
+    "trance",
+    "triphop",
+    "world",
+    "worldfusion"
+  ],
+  "metadata_sha": "b0ae89110ddbdba5ed3ad375910b1cffc738436fbb4138ac4c2801b48fc5ec59",
+  "mappings": {
+    "Afrobeat": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Ambient": {
+      "labels": [
+        "ambient"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Ambient Electronic": {
+      "labels": [
+        "electronic"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Americana": {
+      "labels": [
+        "country"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Asia-Far East": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Avant-Garde": {
+      "labels": [
+        "experimental"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Balkan": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Big Band/Swing": {
+      "labels": [
+        "swing"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Bigbeat": {
+      "labels": [
+        "breakbeat"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Black-Metal": {
+      "labels": [
+        "metal"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Bluegrass": {
+      "labels": [
+        "country"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Blues": {
+      "labels": [
+        "blues"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Bollywood": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Breakbeat": {
+      "labels": [
+        "breakbeat"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Breakcore - Hard": {
+      "labels": [
+        "breakbeat"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Celtic": {
+      "labels": [
+        "celtic"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Chamber Music": {
+      "labels": [
+        "classical"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Chill-out": {
+      "labels": [
+        "chillout"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Chiptune": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Choral Music": {
+      "labels": [
+        "choir"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Composed Music": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Contemporary Classical": {
+      "labels": [
+        "classical"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Country & Western": {
+      "labels": [
+        "country"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Death-Metal": {
+      "labels": [
+        "metal"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Deep Funk": {
+      "labels": [
+        "funk"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Disco": {
+      "labels": [
+        "disco"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Downtempo": {
+      "labels": [
+        "downtempo"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Drone": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Drum & Bass": {
+      "labels": [
+        "drumnbass"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Dubstep": {
+      "labels": [
+        "dubstep"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Easy Listening": {
+      "labels": [
+        "easylistening"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Electroacoustic": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Flamenco": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Folk": {
+      "labels": [
+        "folk"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Free-Jazz": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Funk": {
+      "labels": [
+        "funk"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Garage": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Gospel": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Grindcore": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Hardcore": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Hip-Hop Beats": {
+      "labels": [
+        "hiphop"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "House": {
+      "labels": [
+        "house"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "IDM": {
+      "labels": [
+        "idm"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Indie-Rock": {
+      "labels": [
+        "indie"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Industrial": {
+      "labels": [
+        "industrial"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Instrumental": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Jazz": {
+      "labels": [
+        "jazz"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Kid-Friendly": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Klezmer": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Krautrock": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Lo-Fi": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Loud-Rock": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Lounge": {
+      "labels": [
+        "lounge"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Metal": {
+      "labels": [
+        "metal"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Minimal Electronic": {
+      "labels": [
+        "minimal"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Minimalism": {
+      "labels": [
+        "minimal"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Modern Jazz": {
+      "labels": [
+        "jazz"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "N. Indian Traditional": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "New Age": {
+      "labels": [
+        "newage"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "No Wave": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Noise": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Noise-Rock": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Nu-Jazz": {
+      "labels": [
+        "jazz"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Polka": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Post-Punk": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Post-Rock": {
+      "labels": [
+        "postrock"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Power-Pop": {
+      "labels": [
+        "pop"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Progressive": {
+      "labels": [
+        "progressive"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Punk": {
+      "labels": [
+        "punkrock"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Rock": {
+      "labels": [
+        "rock"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Rock Opera": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Rockabilly": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Salsa": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Shoegaze": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Singer-Songwriter": {
+      "labels": [
+        "singersongwriter"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Sludge": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Sound Collage": {
+      "labels": [
+        "experimental"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Soundtrack": {
+      "labels": [
+        "soundtrack"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Space-Rock": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Symphony": {
+      "labels": [
+        "symphonic"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Synth Pop": {
+      "labels": [
+        "synthpop"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Tango": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Techno": {
+      "labels": [
+        "techno"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Thrash": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Trip-Hop": {
+      "labels": [
+        "triphop"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    }
+  },
+  "train_coverage": {
+    "vocabulary": 85,
+    "mapped_vocabulary": 51,
+    "annotation_occurrences": 5004,
+    "mapped_occurrences": 4242
+  },
+  "limitation": "Partial annotations; precision/F1 are annotation-agreement proxies, not exhaustive acoustic truth."
+}

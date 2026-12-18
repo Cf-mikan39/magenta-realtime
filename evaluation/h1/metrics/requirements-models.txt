@@ -1,0 +1,13 @@
+# AGENTS22 verified versions. Use setup_h1_audio_metrics.sh --install,
+# which selects the official PyTorch cu118 index and pins the PaSST source.
+torch==2.1.0+cu118
+torchvision==0.16.0+cu118
+torchaudio==2.1.0+cu118
+transformers==4.40.2
+laion-clap==1.1.7
+essentia-tensorflow==2.1b6.dev1389
+timm==0.4.12
+# Official Git tag 0.0.19, package metadata reports 0.0.18.
+hear21passt @ git+https://github.com/kkoutini/passt_hear21.git@0198803b474a50728b687459c31b0d6dcdefe807
+# fadtk is a comparison dependency only. Its model loader can auto-download
+# and patch CLAP files; H1 uses pinned read-only adapters instead.

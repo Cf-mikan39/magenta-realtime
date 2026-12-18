@@ -1,0 +1,12 @@
+{
+  "schema": "h1_first5_tag_policy_v1",
+  "id": "gemini_first5_nonempty_fields_v1",
+  "scope": "Gemini cached Test responses rejected solely for exceeding five comma-separated fields",
+  "max_fields": 5,
+  "ordering": "Keep original response order; do not sort or rank tags",
+  "empty_fields": "Strip surrounding whitespace and omit empty fields, as in the existing parser",
+  "duplicates": "Select the first five fields before the existing parser removes duplicates; do not backfill",
+  "valid_outputs": "Keep already-valid raw text byte-for-byte unchanged",
+  "other_format_errors": "Stop; do not repair or regenerate",
+  "disclosure": "User-authorized post-registration amendment after inspecting output format violations, before Test music generation and metric results"
+}

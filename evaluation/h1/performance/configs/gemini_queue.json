@@ -1,0 +1,9 @@
+{
+  "schema": "h1_gemini_queue_v1",
+  "enabled": true,
+  "request_interval_seconds": 120,
+  "max_backoff_seconds": 3600,
+  "max_retry_wait_seconds_per_image": 259200,
+  "continue_after_invalid_output": true,
+  "note": "Operational pacing only. Keep the registered model, prompt, request payload, preprocessing and cache identity unchanged."
+}

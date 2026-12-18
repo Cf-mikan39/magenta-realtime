@@ -1,0 +1,102 @@
+{
+  "asset_lock": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/assets.lock.json",
+  "audio": {
+    "audiobox": "official 20s forward; 10s hop/window duration-weighted mean",
+    "clipping": false,
+    "gain": 0.125,
+    "max_model_input_peak": 1.0,
+    "mono": "float64 arithmetic channel mean before resampling",
+    "muq_windows": [
+      [
+        0,
+        10
+      ],
+      [
+        10,
+        20
+      ]
+    ],
+    "padding": false,
+    "per_file_normalization": false,
+    "resample": "scipy_poly_kaiser5",
+    "sample_rates": {
+      "audiobox": 16000,
+      "muq": 24000
+    },
+    "seconds": 20,
+    "start_seconds": 0
+  },
+  "backends": {
+    "audiobox": {
+      "checkpoint": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/audiobox/model.safetensors",
+      "checkpoint_sha256": "a5a3c2412649cc2384ec525ffd5180ce6c4778f43bed6108e0a1303de04d014e",
+      "heads": [
+        "PQ",
+        "CE",
+        "PC",
+        "CU"
+      ],
+      "license": "CC-BY-4.0",
+      "model_directory": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/audiobox",
+      "python": "/path/to/workspace/magenta_rt2/.venv-h1-quality-audiobox/bin/python",
+      "repo_id": "facebook/audiobox-aesthetics",
+      "revision": "9b1dd8e5df9af7216e836a98974fe3b82c56ded6",
+      "source_commit": "2618e9d451b456e9328b39495b5e6234678aa550",
+      "source_directory": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/vendor/audiobox-aesthetics"
+    },
+    "muq": {
+      "base_config": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/muq_eval/base.yaml",
+      "checkpoint": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/muq_eval/best_model.pt",
+      "checkpoint_sha256": "681048d045e947b285c5ef618d19c05a3bc6d9e0621654ead1e0a8356b6ceaac",
+      "encoder_directory": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/muq_encoder",
+      "encoder_repo_id": "OpenMuQ/MuQ-large-msd-iter",
+      "encoder_revision": "0562a57814f6f8bbd9fdea0a25921a2fce1a841a",
+      "heads": [
+        "MI",
+        "TA"
+      ],
+      "license": "A1 MIT; MuQ encoder weights CC-BY-NC-4.0",
+      "model_config": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/muq_eval/config.yaml",
+      "python": "/path/to/workspace/magenta_rt2/.venv-h1-quality-muq/bin/python",
+      "repo_id": "zhudi2825/MuQ-Eval-A1",
+      "revision": "0e5ca7e28862da62d9bff68dadbc27b47f279c2d",
+      "source_commit": "990325ba8512a24b04ad2bb58149c02a494da975",
+      "source_directory": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/vendor/MuQ-Eval"
+    }
+  },
+  "existing_metrics": {
+    "aggregate": "outputs/evaluation/h1_audio_metrics_624_01/main/aggregate/analysis_001/metrics.json",
+    "per_sample": "outputs/evaluation/h1_audio_metrics_624_01/main/aggregate/analysis_001/per_sample.csv"
+  },
+  "gpu_lock": "/path/to/workspace/magenta_rt2/models/h1_quality_metrics/.inference.lock",
+  "h1_audio_evaluation": "outputs/evaluation/h1_audio_metrics_624_01/main",
+  "h1_generation": "outputs/evaluation/h1_multimodal_01/main",
+  "output": "outputs/evaluation/h1_quality_metrics_20261215_01",
+  "runtime": {
+    "audiobox_precision": "official checkpoint/model forward",
+    "batch_size": 1,
+    "cpu_threads": 2,
+    "device": "cuda",
+    "muq_precision": "official bf16 autocast on CUDA; FP32 CPU smoke",
+    "seed": 0,
+    "tf32": false
+  },
+  "schema": "h1_quality_metrics_v1",
+  "statistics": {
+    "bootstrap_repetitions": 2000,
+    "comparisons": "all 21 method pairs plus family means; uncorrected CIs; descriptive",
+    "confidence": 0.95,
+    "primary": [
+      "MI",
+      "PQ"
+    ],
+    "seed": 20261215,
+    "supplementary": [
+      "CE",
+      "PC",
+      "CU",
+      "MI_second_minus_first"
+    ],
+    "unit": "annotation_group"
+  }
+}

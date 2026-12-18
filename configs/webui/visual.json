@@ -1,0 +1,45 @@
+{
+  "schema": "mrt2_webui_visual_v1",
+  "projection_python": "../.venv-projection/bin/python",
+  "device": "cuda",
+  "load_timeout_seconds": 240,
+  "inference_timeout_seconds": 90,
+  "image_weights": {
+    "clip": "../models/CLIP/clip-vit-base-patch32",
+    "imagebind": "../models/ImageBind/imagebind_huge.pth"
+  },
+  "methods": {
+    "D1": {
+      "label": "CLIP Direct-Audio",
+      "encoder": "clip",
+      "checkpoint": "outputs/projection/museva_direct_audio_01/clip/best.pt",
+      "sha256": "6487f80481cc5bf8f052c49df41ac6fc8a157e7964ad31a895deb9ba2385e067",
+      "epoch": 50,
+      "space": "musiccoca_audio"
+    },
+    "D2": {
+      "label": "IMAGEBIND Direct-Audio",
+      "encoder": "imagebind",
+      "checkpoint": "outputs/projection/museva_direct_audio_01/imagebind/best.pt",
+      "sha256": "2a8fe0e83cdd097d4217e09df7a67c215f769b39a836c3da4b4d2252724ee32a",
+      "epoch": 48,
+      "space": "musiccoca_audio"
+    },
+    "D3": {
+      "label": "CLIP Direct-Text",
+      "encoder": "clip",
+      "checkpoint": "outputs/projection/museva_direct_text_phase1_01/clip/best.pt",
+      "sha256": "0b1fe0eaee4e93fddedbc194b4e10def7a3fa98f12f6d779b5cad3e8d940d933",
+      "epoch": 50,
+      "space": "musiccoca_text_raw"
+    },
+    "D4": {
+      "label": "IMAGEBIND Direct-Text",
+      "encoder": "imagebind",
+      "checkpoint": "outputs/projection/museva_direct_text_phase1_01/imagebind/best.pt",
+      "sha256": "c15828c71079bd90739a7cc114f7faca407ca4f5b96ee489626029c28333e998",
+      "epoch": 49,
+      "space": "musiccoca_text_raw"
+    }
+  }
+}

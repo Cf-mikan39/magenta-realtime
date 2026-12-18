@@ -1,0 +1,14 @@
+{
+  "image_encoder": "clip",
+  "target_normalization": "raw",
+  "training_output_normalization": "none",
+  "projection": {"hidden_dim": 1024, "output_dim": 768, "activation": "gelu", "dropout": 0.1, "layer_norm": false},
+  "loss": {"mse_weight": 1.0, "cosine_weight": 0.1, "norm_weight": 0.0},
+  "contrastive": {"weight": 0.0, "gradient_diagnostics": false},
+  "training": {"optimizer": "adamw", "learning_rate": 0.0001, "weight_decay": 0.0001, "batch_size": 64,
+               "epochs": 50, "patience": 10, "seed": 42, "num_threads": 4},
+  "wandb": {"enabled": true, "project": "mrt2-museva-direct-audio", "entity": null,
+            "name": "museva_direct_audio_clip_raw_seed42", "group": "museva_audio_raw_seed42_v1",
+            "tags": ["MUSE-VA", "Direct-Audio", "CLIP", "RawAudio", "seed42"],
+            "mode": "online", "log_model": false, "resume": "new"}
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画像と音楽の比較</title>
+<style>
+body{font:16px system-ui,sans-serif;max-width:1100px;margin:auto;padding:24px;background:#fafafa;color:#222}
+section{border-top:2px solid #aaa;margin:2rem 0;padding-top:1rem}img{max-width:100%;max-height:340px}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+article{background:white;border:1px solid #ccc;border-radius:8px;padding:16px}label{display:block;margin:10px 0}
+audio{width:100%}textarea{width:95%;height:60px}input,select,button{font:inherit;padding:6px}button{margin:8px}
+header{position:sticky;top:0;background:#fafafaf2;padding:10px 0;border-bottom:1px solid #ddd}#status{white-space:pre-wrap}
+</style>
+<h1>画像と音楽の比較</h1>
+<p>画像に対応する音楽を、できるだけ同じ音量設定で比較してください。各項目は1（低い）〜5（高い）です。
+空欄のまま保存できます。音声には自動の音量調整を加えていません。途中でもエクスポートして保存してください。</p>
+<header><label>評価者ID <input id="evaluator" maxlength="80" autocomplete="off" placeholder="個人名以外の任意ID"></label>
+<button id="json">JSONを保存</button><button id="csv">CSVを保存</button>
+<button id="reset">新しい評価を開始</button>
+<label>保存JSONを再読込 <input type="file" id="import" accept=".json,application/json"></label><div id="status" role="status"></div></header>
+<main id="images"></main>
+<script id="data" type="application/json">__PILOT_DATA__</script><script src="app.js"></script></html>

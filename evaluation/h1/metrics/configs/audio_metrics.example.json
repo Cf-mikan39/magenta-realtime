@@ -1,0 +1,296 @@
+{
+  "schema": "h1_audio_metrics_v2",
+  "output": "outputs/evaluation/h1_audio_metrics_02",
+  "cache": "outputs/evaluation/h1_audio_metrics_cache_01",
+  "dataset_audit": "outputs/evaluation/h1_museva_dataset_01/dataset.json",
+  "main_run": "outputs/evaluation/h1_multimodal_01/main",
+  "python": "/path/to/workspace/magenta_rt2/.venv-h1-metrics/bin/python",
+  "pilot_sources": [
+    {
+      "root": "outputs/generation/museva_direct_audio_pilot_01",
+      "method": "D1",
+      "legacy_method": "clip"
+    },
+    {
+      "root": "outputs/generation/museva_direct_audio_pilot_01",
+      "method": "D2",
+      "legacy_method": "imagebind"
+    },
+    {
+      "root": "outputs/generation/museva_direct_text_phase2_01",
+      "method": "D3",
+      "legacy_method": "clip"
+    },
+    {
+      "root": "outputs/generation/museva_direct_text_phase2_01",
+      "method": "D4",
+      "legacy_method": "imagebind"
+    }
+  ],
+  "models": {
+    "vggish": {
+      "enabled": true,
+      "sample_rate": 16000,
+      "device": "cpu",
+      "packages": [
+        "torch",
+        "resampy",
+        "soundfile"
+      ],
+      "source_directory": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/vggish/source",
+      "source_sha256_files": {
+        "LICENSE": "360f250211394d9657d3079cd161888a847a8d4c97a1bf2e4155431acc325d8c",
+        "README.md": "105de50a53b7ee7c37169d766fb6257595845ef213127c5e2b06334f4c2b45f5",
+        "hubconf.py": "03edd6c18df94a7bb245ea6935770ec02faa8a59acc10574c95091c01c2f7864",
+        "torchvggish/mel_features.py": "68803c00743cb43139db12836b5e745a977cdb81443257fa716cd520d7e5e948",
+        "torchvggish/vggish.py": "fd227c0ff5e6646c5b8097d54fa2c1d1a3921bab7dda037f58cee4a8bfaa6ee8",
+        "torchvggish/vggish_input.py": "aaf458f852346c70971b8aadfa92e60a59d25c8a6b566575f15700644e8b3e22",
+        "torchvggish/vggish_params.py": "61698102149a94a6ce8f567f6abfad8b1b04760825396f33f9d4f31e66e79c5f"
+      },
+      "assets": {
+        "checkpoint": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/vggish/vggish-10086976.pth",
+          "sha256": "10086976245803799d9194e9a73d9b6c1549c71d1b80106f5cade5608a561f4b",
+          "url": "https://github.com/harritaylor/torchvggish/releases/download/v0.1/vggish-10086976.pth",
+          "license": "Apache-2.0 upstream torchvggish repository; original AudioSet data terms separate",
+          "bytes": 288567937,
+          "availability": "pre-existing local Torch cache; not downloaded in AGENTS21"
+        }
+      },
+      "definition": "FADtk vggish use_pca=False use_activation=False, all 0.96s patches, 128D"
+    },
+    "essentia_tags": {
+      "enabled": true,
+      "sample_rate": 16000,
+      "device": "cpu",
+      "packages": [
+        "essentia-tensorflow"
+      ],
+      "assets": {
+        "effnet": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/essentia/discogs_effnet/discogs-effnet-bs64-1.pb",
+          "sha256": "3ed9af50d5367c0b9c795b294b00e7599e4943244f4cbd376869f3bfc87721b1",
+          "url": "https://essentia.upf.edu/models/feature-extractors/discogs-effnet/discogs-effnet-bs64-1.pb",
+          "license": "CC-BY-NC-SA-4.0",
+          "bytes": 18366619
+        },
+        "genre": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/essentia/genre/mtg_jamendo_genre-discogs-effnet-1.pb",
+          "sha256": "a46f94fd85b03b403d6498a820e3ee652e05a24fc2a344d84545ac36224e698e",
+          "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_genre/mtg_jamendo_genre-discogs-effnet-1.pb",
+          "license": "CC-BY-NC-SA-4.0",
+          "bytes": 2803280
+        },
+        "instrument": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/essentia/instrument/mtg_jamendo_instrument-discogs-effnet-1.pb",
+          "sha256": "2e8c3003c722e098da371b6a1f7ad0ce62fac0dcfc09c7c7997d430941196c2a",
+          "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_instrument/mtg_jamendo_instrument-discogs-effnet-1.pb",
+          "license": "CC-BY-NC-SA-4.0",
+          "bytes": 2706836
+        },
+        "mood": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/essentia/moodtheme/mtg_jamendo_moodtheme-discogs-effnet-1.pb",
+          "sha256": "03f2b047020aee4ab39f8880da7bdae2a36d06a1508d656c6d424ad4d6de07a9",
+          "url": "https://essentia.upf.edu/models/classification-heads/mtg_jamendo_moodtheme/mtg_jamendo_moodtheme-discogs-effnet-1.pb",
+          "license": "CC-BY-NC-SA-4.0",
+          "bytes": 2739668
+        }
+      },
+      "metadata": {
+        "genre": "evaluation/h1/metrics/metadata/genre.json",
+        "instrument": "evaluation/h1/metrics/metadata/instrument.json",
+        "mood": "evaluation/h1/metrics/metadata/mood.json"
+      },
+      "definition": "Independent Sigmoid classes, arithmetic mean over patches"
+    },
+    "essentia_va": {
+      "enabled": true,
+      "sample_rate": 16000,
+      "device": "cpu",
+      "packages": [
+        "essentia-tensorflow"
+      ],
+      "assets": {
+        "musicnn": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/essentia/msd_musicnn/msd-musicnn-1.pb",
+          "sha256": "cdea0722bcee7f731286843f2233e3aa69887bb5c3e2dce011eff55f38d04f3e",
+          "url": "https://essentia.upf.edu/models/feature-extractors/musicnn/msd-musicnn-1.pb",
+          "license": "CC-BY-NC-SA-4.0",
+          "bytes": 3197999
+        },
+        "va": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/essentia/deam/deam-msd-musicnn-2.pb",
+          "sha256": "beb5eeb0909266eeb78b8d6bb1323b10829cf2fe55e3c01a13fa1846fa98b371",
+          "url": "https://essentia.upf.edu/models/classification-heads/deam/deam-msd-musicnn-2.pb",
+          "license": "CC-BY-NC-SA-4.0",
+          "bytes": 82460
+        }
+      },
+      "definition": "DEAM-2, valence then arousal, 1..9; patch arithmetic mean, no clamp"
+    },
+    "clap_music": {
+      "enabled": true,
+      "sample_rate": 48000,
+      "device": "cuda",
+      "packages": [
+        "torch",
+        "laion-clap",
+        "transformers"
+      ],
+      "tokenizer_directory": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/laion_clap/tokenizer",
+      "tokenizer_sha256_files": {
+        "config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+        "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+        "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+        "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+      },
+      "assets": {
+        "checkpoint": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/laion_clap/checkpoints/music_audioset_epoch_15_esc_90.14.pt",
+          "sha256": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd",
+          "bytes": 2352471003,
+          "url": "https://huggingface.co/lukewys/laion_clap/resolve/main/music_audioset_epoch_15_esc_90.14.pt",
+          "license": "CC0-1.0 checkpoint card; Apache-2.0 runtime package; original data terms separate"
+        }
+      },
+      "definition": "HTSAT-base music+AudioSet+LAION630k. FADtk 10s chunks,1s hop,zero-pad tail,int16 roundtrip. Clip=unit(mean(unit(patches))). Text max77 tokens, tags/caption separate",
+      "auxiliary_tokenizers": {
+        "bert": {
+          "directory": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/laion_clap/import_tokenizers/bert",
+          "sha256_files": {
+            "config.json": "7160e1553ad2ca51d8c1cb066be533db31826e12d173824c1bb0cb1a4f187d20",
+            "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+            "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+          },
+          "repository": "google-bert/bert-base-uncased",
+          "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+          "purpose": "CLAP import-time tokenizer only; not the music Text Encoder"
+        },
+        "bart": {
+          "directory": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/laion_clap/import_tokenizers/bart",
+          "sha256_files": {
+            "config.json": "c4022c931216afcb778991477332e5312aca8be478027ee3a8bf34b7004c44e2",
+            "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+            "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+          },
+          "repository": "facebook/bart-base",
+          "revision": "aadd2ab0ae0c8268c7c9693540e9904811f36177",
+          "purpose": "CLAP import-time tokenizer only; not the music Text Encoder"
+        }
+      }
+    },
+    "passt": {
+      "enabled": true,
+      "sample_rate": 32000,
+      "device": "cuda",
+      "packages": [
+        "torch",
+        "hear21passt"
+      ],
+      "assets": {
+        "checkpoint": {
+          "path": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/passt/passt-s-f128-p16-s10-ap.476-swa.pt",
+          "sha256": "302903fa8c4aee817b11dc982da0b29aaf8d11a3e722420476d0a12c9db70c2c",
+          "url": "https://github.com/kkoutini/PaSST/releases/download/v0.0.1-audioset/passt-s-f128-p16-s10-ap.476-swa.pt",
+          "license": "Apache-2.0 official inference setup.py/source; no separate checkpoint/data license found",
+          "bytes": 344665734
+        }
+      },
+      "definition": "527 AudioSet logits; MusicGen softmax per <=10s segment; drop <=0.15s tail; segmentwise reference->generated KL; epsilon1e-6"
+    }
+  },
+  "preprocessing_file": "evaluation/h1/metrics/configs/preprocessing.json",
+  "genre_mapping_file": "evaluation/h1/metrics/configs/genre_mapping.json",
+  "instrument_mapping_file": "evaluation/h1/metrics/configs/instrument_mapping.json",
+  "emotion_mapping_file": "evaluation/h1/metrics/configs/emotion_mapping.json",
+  "protocol": {
+    "pilot_reviewed": true,
+    "mapping_reviewed": true,
+    "window_and_gain_reviewed": true,
+    "test_used_for_tuning": false
+  },
+  "classification": {
+    "threshold": 0.5,
+    "top_k": 5,
+    "precision_f1_interpretation": "partial_annotation_agreement_proxy",
+    "diagnostic_thresholds": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "legacy_metrics_tier": "diagnostic"
+  },
+  "clap_text_fields": [
+    "music_tags",
+    "music_caption"
+  ],
+  "statistics": {
+    "bootstrap_repeats": 2000,
+    "seed": 20261201,
+    "resampling_unit": "annotation_group",
+    "fad_bootstrap_repeats": 0,
+    "fad_sensitivity_counts": [
+      50,
+      100,
+      250,
+      625
+    ]
+  },
+  "reports": {
+    "pilot": "docs/h1_audio_metrics_legacy_results_20261202.md",
+    "pilot_seven": "docs/h1_audio_metrics_seven_pilot_results_20261202.md",
+    "main": "docs/h1_audio_metrics_main_results_20261202.md"
+  },
+  "runtime_environment": {
+    "HF_HOME": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/cache/huggingface",
+    "TORCH_HOME": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/cache/torch",
+    "MPLCONFIGDIR": "/path/to/workspace/magenta_rt2/models/h1_audio_metrics/cache/matplotlib",
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "TOKENIZERS_PARALLELISM": "false",
+    "WANDB_MODE": "disabled",
+    "WANDB_DISABLED": "true",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "HF_HUB_OFFLINE": "1",
+    "TRANSFORMERS_OFFLINE": "1"
+  },
+  "pilot_seven_run": "outputs/evaluation/h1_multimodal_01/pilot",
+  "generation_config_file": "evaluation/h1/configs/benchmark.json",
+  "tag_taxonomy_files": {
+    "genre": "evaluation/h1/metrics/configs/genre_agents23.json",
+    "instrument": "evaluation/h1/metrics/configs/instrument_agents23.json"
+  },
+  "metric_tiers": {
+    "primary": [
+      "fad_vggish",
+      "target_va_distance",
+      "reference_va_distance",
+      "clap_audio_reference_cosine",
+      "clap_audio_text_music_tags",
+      "clap_audio_text_music_caption"
+    ],
+    "supplementary": [
+      "fad_clap_music",
+      "genre_strict",
+      "genre_family",
+      "instrument_strict",
+      "instrument_family",
+      "passt_kl_reference_to_generated",
+      "mood"
+    ],
+    "diagnostic": [
+      "annotation_based_threshold_precision_recall_f1",
+      "peak",
+      "rms",
+      "nonfinite",
+      "overrange",
+      "silence"
+    ],
+    "composite_score": false
+  }
+}

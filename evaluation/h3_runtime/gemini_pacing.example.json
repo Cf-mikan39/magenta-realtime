@@ -1,0 +1,5 @@
+{
+  "schema": "h3_pacing_override_v1",
+  "gemini_min_interval_seconds": 300,
+  "reason": "Example operational request pacing; choose an interval appropriate for your own quota."
+}

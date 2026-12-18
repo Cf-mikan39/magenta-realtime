@@ -1,0 +1,100 @@
+{
+  "musiccoca": "/path/to/mrt2-assets/resources/musiccoca",
+  "musiccoca_assets": {
+    "audio_preprocessor.tflite": "656ca4c358451c2b85932e66efcfd2ba62492f4435953d775bfc1d3c08329a30",
+    "mapper.tflite": "2f9743cc8f121a588b69c7f4d79a2a4111ce81864cbde8830054cd5e97f3d717",
+    "music_encoder.tflite": "0d4501af799834e383d904c34ee826c61eb53c69682bf15a981a46c1bb32793a",
+    "pretrained_vector_quantizer.tflite": "7a8a19e2119ad405818eae84a331a970f1a582b3389d4bfd27814f75b455a444",
+    "spm.model": "ff325a99b61ba5726cf6437cde6eefbb633dbaa363a684f7a97ed99b55202cca",
+    "text_encoder.tflite": "e1222e3418cbe8cc2623939571bae8e9ab6f0d511404b0d83da69f4e6e11b272"
+  },
+  "mrt2_checkpoint": "/path/to/mrt2-assets/checkpoints/mrt2_small.safetensors",
+  "mrt2_sha256": "5dd1cbc7c606c512c21de0bcb04d4818bf0a3b873d7cbb9d1556d67d3b034de3",
+  "image_weights": {
+    "clip": "../models/CLIP/clip-vit-base-patch32",
+    "imagebind": "../models/ImageBind/imagebind_huge.pth"
+  },
+  "ollama_root": "/path/to/workspace/ollama-local/models",
+  "methods": {
+    "V1": {
+      "label": "Gemini API",
+      "key": "gemini",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "seed": 42,
+      "temperature": 0,
+      "max_output_tokens": 256,
+      "space": "per_tag_mapper_unit_mean"
+    },
+    "V2": {
+      "label": "Ollama Gemma 4 E4B",
+      "key": "gemma",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "seed": 42,
+      "temperature": 0,
+      "max_output_tokens": 256,
+      "space": "per_tag_mapper_unit_mean",
+      "manifest": "/path/to/workspace/ollama-local/models/manifests/registry.ollama.ai/library/gemma4/e4b",
+      "manifest_sha256": "ccd2e5fbe4af129173bfdbabe85a93e195c01460860a8a2066efe4d9362dc6f2",
+      "runner": "llamacpp",
+      "format": "gguf",
+      "declared_file_type": 15,
+      "quantization_note": "Ollama config declaration; individual tensor mix not inspected",
+      "quantization": "Q4_K_M",
+      "model_type": "7.5B",
+      "metadata_ollama_version": "0.40.6"
+    },
+    "V3": {
+      "label": "Ollama Qwen3.5-4B",
+      "key": "qwen",
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "seed": 42,
+      "temperature": 0,
+      "max_output_tokens": 256,
+      "space": "per_tag_mapper_unit_mean",
+      "manifest": "/path/to/workspace/ollama-local/models/manifests/registry.ollama.ai/library/qwen3.5/4b",
+      "manifest_sha256": "e0b8c85c75aad2573ff49bec177ebb1013772fba665a53d64c04266439a2222d",
+      "runner": "llamacpp",
+      "format": "gguf",
+      "declared_file_type": 15,
+      "quantization_note": "Ollama config declaration; individual tensor mix not inspected",
+      "quantization": "Q4_K_M",
+      "model_type": "4.2B",
+      "metadata_ollama_version": "0.40.6"
+    },
+    "D1": {
+      "label": "CLIP Direct-Audio",
+      "encoder": "clip",
+      "checkpoint": "outputs/projection/museva_direct_audio_01/clip/best.pt",
+      "sha256": "6487f80481cc5bf8f052c49df41ac6fc8a157e7964ad31a895deb9ba2385e067",
+      "epoch": 50,
+      "space": "musiccoca_audio"
+    },
+    "D2": {
+      "label": "IMAGEBIND Direct-Audio",
+      "encoder": "imagebind",
+      "checkpoint": "outputs/projection/museva_direct_audio_01/imagebind/best.pt",
+      "sha256": "2a8fe0e83cdd097d4217e09df7a67c215f769b39a836c3da4b4d2252724ee32a",
+      "epoch": 48,
+      "space": "musiccoca_audio"
+    },
+    "D3": {
+      "label": "CLIP Direct-Text",
+      "encoder": "clip",
+      "checkpoint": "outputs/projection/museva_direct_text_phase1_01/clip/best.pt",
+      "sha256": "0b1fe0eaee4e93fddedbc194b4e10def7a3fa98f12f6d779b5cad3e8d940d933",
+      "epoch": 50,
+      "space": "musiccoca_text_raw"
+    },
+    "D4": {
+      "label": "IMAGEBIND Direct-Text",
+      "encoder": "imagebind",
+      "checkpoint": "outputs/projection/museva_direct_text_phase1_01/imagebind/best.pt",
+      "sha256": "c15828c71079bd90739a7cc114f7faca407ca4f5b96ee489626029c28333e998",
+      "epoch": 49,
+      "space": "musiccoca_text_raw"
+    }
+  }
+}

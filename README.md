@@ -1,61 +1,78 @@
-
 ![Web UI overview](docs/images/webui.png)
+
+[▶ Watch the introduction video — MRT2 for Linux (MP4, 2:04)](docs/video/MRT2_for_Linux_紹介動画.mp4)
 
 # Magenta RealTime 2 — Linux Web UI & Visual Music Control
 
-> A research fork of [Google Magenta RealTime 2](https://github.com/magenta/magenta-realtime), extending the original model with **real-time music generation on Linux/NVIDIA GPUs**, a **browser-based control interface**, and **visual-to-music control using VLMs**.
+A research fork of [Google Magenta RealTime 2](https://github.com/magenta/magenta-realtime) for generating and controlling music in real time on a Linux/NVIDIA GPU server, through a browser.
 
-This repository builds on the original MRT2 model and Python/JAX inference library. For the underlying model, official applications, model downloads, and general installation instructions, see the [upstream repository](https://github.com/magenta/magenta-realtime) and [official documentation](https://magenta.github.io/magenta-realtime/).
+Change the music with text, an image, your camera, or a shared screen while playback continues.
 
-## Features Added in This Fork
+## Features
 
-- **Linux real-time streaming:** Stateful MRT2 generation and browser playback using JAX, FastAPI, and WebSockets (tested with `mrt2_small` on NVIDIA GPU hardware).
-- **Interactive Web UI:** A 2D prompt surface, sliders for prompt weights and generation parameters, and live control without restarting the music stream.
-- **Visual input:** Image and camera input for exploring visual-to-music interaction.
-- **Three VLM backends:** Visual scenes are converted into music-related style descriptions (e.g., genre, mood, and instruments), then used as conditioning for MRT2:
-  - **Gemini 3.5 Flash-Lite** via the Gemini API
-  - **Gemma 4 E4B** via local Ollama (`gemma4:e4b`)
-  - **Qwen 3.5 4B** via local Ollama (`qwen3.5:4b`)
+- **Real-time music in your browser:** Generate music on a Linux server and listen from your computer.
+- **Text controls:** Blend musical prompts using sliders and a 2D surface. Adjust the sound during playback.
+- **Three visual input modes:** Use a still image, share a screen, or capture camera snapshots. Choose a refresh interval or update automatically after each inference finishes.
+- **Three VLM options:** Gemini API, local Gemma 4 E4B, or local Qwen3.5-4B. The model describes the image as musical style tags. **Gemma is the default.**
+- **Four Projection options:** CLIP or ImageBind, each with Direct-Audio and Direct-Text models, can turn images into musical conditions without a VLM conversation.
+- **Flexible blending:** Combine text and visual conditions, or use visual conditions alone.
+- **Performance controls:** MIDI, modulation, hand controls, Jam/Solo modes, and WAV recording/export.
 
-## Web UI
+## Explore the Web UI
 
-Interactively change musical conditions through the 2D surface and sliders while listening to the generated audio. The camera can also provide visual input for VLM-based control.
+Move between prompts on the 2D surface, adjust their weights, and listen to the music change.
 
 ![2D surface and sliders](docs/images/2dsurface.png)
-![Landmark interaction](docs/images/landmark.png)
 
-## Visual-to-Music Control
+Visual control accepts uploaded images, camera snapshots, and screen sharing. All three modes use the same model selector.
 
-The Web UI supports Gemini 3.5 Flash-Lite (API) and two local VLMs (Gemma 4 E4B and Qwen 3.5 4B through Ollama). An image or camera frame is interpreted as a music-style description and used to update the generation condition.
+![Visual-to-music interface](docs/images/vlm.png)
 
-![VLM image-to-music interface](docs/images/vlm.png)
+Hand controls offer another way to interact with the music.
 
-## Running the Linux Web UI
+![Hand interaction](docs/images/landmark.png)
 
-First, install the project's Python dependencies and download the MRT2 model/resources. Refer to the upstream [installation guide](https://github.com/magenta/magenta-realtime/blob/main/docs/installation.md) for general JAX/CUDA setup. Run the following commands from the repository root in the environment configured for this fork.
+## Get started
 
-### Optional: Set up a VLM
+You need a Linux server with a suitable NVIDIA GPU, a configured Python/JAX environment, and the MRT2 model resources. Follow the [installation guide](docs/installation.md) and [model setup](docs/models.md) first.
 
-- **Gemini 3.5 Flash-Lite:** Set the `GEMINI_API_KEY` environment variable in the shell before launching the Web UI server.
-- **Gemma 4 E4B / Qwen 3.5 4B:** Install [Ollama](https://ollama.com/), download the required model (`gemma4:e4b` and/or `qwen3.5:4b`), and ensure that the Ollama server is running in a separate terminal or as a service.
-
-### Launch the server
+From this repository's root, launch the current Web UI:
 
 ```bash
-python scripts/jax_realtime_web.py \
+python scripts/jax_realtime_web_visual.py \
   --model mrt2_small \
-  --port 8001 \
+  --host 127.0.0.1 --port 8001 \
   --ollama-host http://127.0.0.1:11434
 ```
 
-Open **http://127.0.0.1:8001** in your browser.
+Open **http://127.0.0.1:8001**. For a remote server, forward port 8001 over SSH or VS Code Remote SSH.
 
-The browser UI can be used without a VLM; Gemini credentials or Ollama are needed only when selecting their respective visual-control backends. 
+Text controls work without a visual model. For visual control:
 
-## Upstream, License, and Citation
+- **Gemma / Qwen:** Run Ollama on the server with `gemma4:e4b` or `qwen3.5:4b` installed. Match `--ollama-host` to your Ollama address.
+- **Gemini:** Set `GEMINI_API_KEY` in the server's environment. Selected images are sent to the Gemini API.
+- **Projection:** Supply the corresponding image encoder and trained Projection checkpoint, and configure their paths in `configs/webui/visual.json`. These weights are **not included** in this repository.
 
-This is an independent research fork, **not an official Google Magenta release**. The original MRT2 model and upstream code were developed by Google Magenta / Google DeepMind. See the [official repository](https://github.com/magenta/magenta-realtime) for the original features and documentation.
+Camera and screen sharing require browser permission and a localhost or HTTPS connection. Choose an image source and model, start visual input, then start playback.
 
-The upstream source code is distributed under **Apache License 2.0**, and MRT2 model weights are distributed under **Creative Commons Attribution 4.0** (see the upstream [model card](https://github.com/magenta/magenta-realtime/blob/main/MODEL.md)). Preserve upstream copyright and license notices when redistributing modified files. See the repository's license files for the applicable terms.
+See the [Web UI guide](docs/guides/linux_web_ui.md) for setup and basic controls.
 
-For the original model and research, see the upstream citation instructions and the [Live Music Models technical report](https://arxiv.org/abs/2508.04651).
+## Repository guide
+
+| Directory | Contents |
+|---|---|
+| `magenta_rt/` | Music generation and Web UI backend |
+| `examples/linux_web/`, `examples/linux_web_projection/` | Browser interface |
+| `configs/webui/` | Visual model settings |
+| `projection/` | Image-to-music Projection tools |
+| `evaluation/` | Research evaluation tools |
+| `scripts/` | Launchers and utilities |
+| `docs/` | Public guides, screenshots, and introduction video |
+
+Model weights, datasets, generated recordings, and local research notes are kept separately. For optional research tooling and configuration templates, see the [documentation overview](docs/README.md).
+
+## Upstream and license
+
+This is an independent research fork of Google Magenta RealTime 2. The original model, inference library, and official applications are maintained in the [upstream repository](https://github.com/magenta/magenta-realtime).
+
+See [LICENSE](LICENSE) for the source-code license and [MODEL.md](MODEL.md) for the original model information and attribution. Additional models and datasets have their own terms. For the original research, see the upstream citation instructions and [Live Music Models technical report](https://arxiv.org/abs/2508.04651).

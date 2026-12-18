@@ -1,0 +1,9 @@
+{
+  "schema": "h4_io_fix_v1",
+  "baseline": "outputs/evaluation/h4_realtime_20261215_01",
+  "comparison_parent": "outputs/evaluation/h4_c_iofix_20261215_04",
+  "output": "outputs/evaluation/h4_final_20261215_01",
+  "direct_methods": ["D1", "D2", "D3", "D4"],
+  "gemini_retry": {"max_attempts_per_image": 3, "base_backoff_seconds": 5, "max_backoff_seconds": 120, "max_wait_seconds_per_image": 240},
+  "diagnostics": {"enabled": true, "heartbeat_seconds": 0.01, "stack_threshold_seconds": 0.05, "stack_interval_seconds": 0.1, "max_events": 100000}
+}

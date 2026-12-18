@@ -1,0 +1,69 @@
+{
+  "schema": "h1_v1",
+  "models_file": "evaluation/h1/configs/models.json",
+  "audio_analysis_file": "evaluation/h1/configs/audio_analysis.json",
+  "listening_file": "evaluation/h1/configs/listening.json",
+  "dataset_root": "/path/to/workspace/dataset/muse_va/extracted",
+  "dataset_audit": "outputs/evaluation/h1_museva_dataset_01",
+  "pilot_source": "outputs/generation/museva_direct_text_phase2_01",
+  "text_run": "outputs/projection/museva_direct_text_phase1_01",
+  "audio_run": "outputs/projection/museva_direct_audio_01",
+  "art2mus_cache_manifests": [
+    "outputs/projection/art2mus_20261109_v1/full/clip_cache/manifest.json",
+    "outputs/projection/art2mus_20261109_v1/full/audio_cache/manifest.json"
+  ],
+  "output": "outputs/evaluation/h1_multimodal_01",
+  "cache": "outputs/evaluation/h1_cache_01",
+  "diagnostic_output": "outputs/evaluation/h1_existing_diagnostic_20261127_final",
+  "diagnostic_report": "docs/direct_audio_text_mapper_diagnostic_20261127.md",
+  "main_count": 625,
+  "pilot_count": 10,
+  "reference_seconds": 20,
+  "seconds": 20,
+  "seeds": [
+    0
+  ],
+  "parameter_seed": 42,
+  "generation": {
+    "size": "mrt2_small",
+    "temperature": 1.1,
+    "top_k": 50,
+    "cfg_musiccoca": 1.6,
+    "cfg_notes": 2.4,
+    "cfg_drums": 4.0,
+    "musiccoca_masked_tail_levels": 6,
+    "num_cfgs": 2,
+    "int16_outputs": false
+  },
+  "device": "cuda",
+  "python": {
+    "mrt2": "../.venv/bin/python",
+    "projection": "../.venv-projection/bin/python"
+  },
+  "vlm": {
+    "prompt": "You are a visual-to-music style translator.\nAnalyze the input image and convert its visual atmosphere into an English\nmusic style prompt for an instrumental music generation model.\nReturn exactly one line of comma-separated music tags. Use 3 to 5 tags, never more than 5.\nUse individual words or short noun phrases, not complete sentences.\nDo not use conjunctions such as \"and\" or \"with\".\nDo not include explanations or introductory text.\nFocus on mood, genre, instruments, musical texture, rhythm, tempo, and energy.\nAvoid literal image descriptions. Do not add environmental sound effects.\nExample: dreamy, ambient lo-fi, soft piano, warm synth pads, low energy",
+    "aggregation": "per_tag_mapper_mean",
+    "allow_extra_tags": false,
+    "ollama_host": "http://127.0.0.1:21434",
+    "timeout_seconds": 120,
+    "max_transport_attempts": 2,
+    "retry_delay_seconds": 2,
+    "external_api_approved": false,
+    "request_options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 256,
+      "think": false,
+      "gemini_thinking": "minimal"
+    },
+    "gemini_pricing": {
+      "input_usd_per_million_tokens": null,
+      "output_usd_per_million_tokens": null,
+      "note": "Fill reviewed current rates before execution; cost uses returned usage metadata, no guessed prices"
+    }
+  },
+  "reports": {
+    "pilot": "docs/h1_multimodal_benchmark_pilot_results_20261127.md",
+    "main": "docs/h1_multimodal_benchmark_main_results_20261127.md"
+  }
+}

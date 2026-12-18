@@ -1,0 +1,50 @@
+{
+  "schema": "museva_direct_audio_v1",
+  "dataset_root": "/path/to/workspace/dataset/muse_va/extracted",
+  "phase1": "outputs/projection/museva_direct_text_phase1_01",
+  "phase2": "outputs/generation/museva_direct_text_phase2_01",
+  "output": "outputs/projection/museva_direct_audio_01",
+  "generation_output": "outputs/generation/museva_direct_audio_pilot_01",
+  "smoke_output": "outputs/generation/museva_direct_audio_smoke_01",
+  "report": "docs/museva_direct_audio_results_20261118.md",
+  "generation_report": "docs/museva_direct_audio_pilot_results_20261118.md",
+  "smoke_report": "docs/museva_direct_audio_smoke_20261118.md",
+  "python": {
+    "mrt2": "../.venv/bin/python",
+    "projection": "../.venv-projection/bin/python",
+    "plot": "../.venv-diagnostics-plot/bin/python"
+  },
+  "configs": {
+    "clip": "projection/configs/direct_audio/museva/museva_audio_clip.json",
+    "imagebind": "projection/configs/direct_audio/museva/museva_audio_imagebind.json"
+  },
+  "legacy": {
+    "clip": "outputs/projection/art2mus_train_20261109_v1/P-A1/best.pt",
+    "imagebind": "outputs/projection/art2mus_train_20261109_v1/P-A2/best.pt"
+  },
+  "models": {
+    "musiccoca": "/path/to/mrt2-assets/resources/musiccoca",
+    "clip": "../models/CLIP/clip-vit-base-patch32",
+    "imagebind": "../models/ImageBind/imagebind_huge.pth"
+  },
+  "expected_sha256": {
+    "audio_preprocessor.tflite": "656ca4c358451c2b85932e66efcfd2ba62492f4435953d775bfc1d3c08329a30",
+    "music_encoder.tflite": "0d4501af799834e383d904c34ee826c61eb53c69682bf15a981a46c1bb32793a",
+    "pretrained_vector_quantizer.tflite": "7a8a19e2119ad405818eae84a331a970f1a582b3389d4bfd27814f75b455a444"
+  },
+  "mrt2_checkpoint": "/path/to/mrt2-assets/checkpoints/mrt2_small.safetensors",
+  "mrt2_checkpoint_sha256": "5dd1cbc7c606c512c21de0bcb04d4818bf0a3b873d7cbb9d1556d67d3b034de3",
+  "training_device": "cuda",
+  "evaluation_device": "cpu",
+  "latency_device": "cuda",
+  "latency_repeats": 10,
+  "latency_timeout": 300,
+  "shuffle_seed": 42,
+  "blind_seed": 20261118,
+  "excluded_short_audio_ids": [
+    "472eb759-3796-4fac-b495-eb52cb97858a__4be72d8e-cba3-4363-889b-299abee9e578",
+    "7f5982f6-8d9d-4fb7-b22f-0f5495687a44__b7f15f11-88ff-4332-91ac-aeef314d8a0a",
+    "9d0c5870-33cf-4f28-9e4f-7003fdee1851__025a9675-2c0a-4b21-841e-e339357ff95c",
+    "fa9640de-1f27-4a0a-86b8-7ba177445df1__328b3599-baab-4a73-8ff6-b1ed91605136"
+  ]
+}

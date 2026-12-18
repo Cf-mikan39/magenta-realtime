@@ -1,0 +1,7 @@
+{
+  "schema": "h4_io_fix_v1",
+  "baseline": "outputs/evaluation/h4_realtime_20261215_01",
+  "output": "outputs/evaluation/h4_c_iofix_20261215_04",
+  "direct_methods": ["D1", "D2", "D3", "D4"],
+  "gemini_retry": {"max_attempts_per_image": 3, "base_backoff_seconds": 5, "max_backoff_seconds": 120, "max_wait_seconds_per_image": 240}
+}

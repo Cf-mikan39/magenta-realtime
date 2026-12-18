@@ -34,6 +34,7 @@ import dataclasses
 import functools
 import hashlib
 import pathlib
+import threading
 from typing import Any, List, Optional
 
 from ai_edge_litert.interpreter import Interpreter
@@ -348,6 +349,7 @@ class MusicCoCa(MusicCoCaBase):
   Expects the following files in the resource directory:
     - spm.model              (SentencePiece vocabulary)
     - text_encoder.tflite    (text → 768-dim embedding)
+    - mapper.tflite          (raw text embedding + noise → audio embedding)
     - audio_preprocessor.tflite  (raw audio → preprocessed features)
     - music_encoder.tflite       (preprocessed features → 768-dim embedding)
     - pretrained_vector_quantizer.tflite  (768-dim embedding → RVQ tokens)
@@ -370,6 +372,7 @@ class MusicCoCa(MusicCoCaBase):
     self._resource_dir = pathlib.Path(
         resource_dir or paths.musiccoca_dir()
     )
+    self._mapper_lock = threading.RLock()
     if not lazy:
       self._vocab  # pylint: disable=pointless-statement
       self._text_encoder  # pylint: disable=pointless-statement
@@ -430,6 +433,70 @@ class MusicCoCa(MusicCoCaBase):
   # Text embedding
   # ---------------------------------------------------------------------------
 
+  def map_text_embeddings(
+      self, text_embeddings: np.ndarray, seed: int = 0,
+      normalize: bool = True, *, input_space: str = 'musiccoca_text_raw',
+  ) -> np.ndarray:
+    """Map raw Text float32[D] or float32[N,D] to Audio; preserve shape.
+
+    No input casting, normalization, clipping, or space conversion is performed.
+    Empty batches, nonfinite/zero/float32-unrepresentable norms are rejected.
+    ``normalize=False`` returns musiccoca_audio_mapper_raw; True returns
+    musiccoca_audio_mapper_unit using the original float32 L2 calculation.
+    The seed is an integer in [0, 2**32-1] (bool is rejected). As in the original
+    string API, RandomState(seed) restarts FOR EACH ROW: batch ordering does not
+    change noise. Mapper calls on this instance are serialized. Text encoding
+    and RVQ still require the existing single worker / external serialization.
+    This API performs inference only; it provides no autograd connection.
+    """
+    if input_space != 'musiccoca_text_raw':
+      raise ValueError('Mapper input_space must be musiccoca_text_raw')
+    if not isinstance(text_embeddings, np.ndarray):
+      raise TypeError('Text embeddings must be a numpy float32 array')
+    if text_embeddings.dtype != np.float32:
+      raise TypeError('Text embeddings must have dtype float32; no implicit cast')
+    if (text_embeddings.ndim not in (1, 2) or
+        text_embeddings.shape[-1] != self.config.embedding_dim or
+        text_embeddings.size == 0):
+      raise ValueError('Expected nonempty [768] or [N,768] Text embeddings')
+    if (isinstance(seed, (bool, np.bool_)) or
+        not isinstance(seed, (int, np.integer))):
+      raise TypeError('seed must be an integer, not bool')
+    if not 0 <= int(seed) < 2**32:
+      raise ValueError('seed must be in [0, 2**32-1]')
+    if not isinstance(normalize, bool):
+      raise TypeError('normalize must be bool')
+    rows = text_embeddings.reshape(-1, self.config.embedding_dim)
+    if not np.all(np.isfinite(rows)):
+      raise ValueError('Text embeddings contain NaN/Inf')
+    with np.errstate(over='ignore', under='ignore', invalid='ignore'):
+      norms = np.linalg.norm(rows, axis=-1)
+    if np.any(~np.isfinite(norms)) or np.any(norms <= 0):
+      raise ValueError('Text embeddings have zero or invalid float32 L2 norm')
+    values = []
+    with self._mapper_lock:
+      mapper = self._mapper
+      inputs, outputs = mapper.get_input_details(), mapper.get_output_details()
+      expected = (1, self.config.embedding_dim)
+      if (len(inputs) != 2 or len(outputs) != 1 or
+          any(tuple(d['shape']) != expected or d['dtype'] != np.float32
+              for d in [*inputs, *outputs])):
+        raise ValueError('Unexpected Mapper tensor shape/dtype contract')
+      for emb in rows:
+        noise = np.random.RandomState(int(seed)).randn(*emb.shape).astype(np.float32)
+        mapper.set_tensor(inputs[0]['index'], emb.reshape(inputs[0]['shape']))
+        mapper.set_tensor(inputs[1]['index'], noise.reshape(inputs[1]['shape']))
+        mapper.invoke()
+        result = mapper.get_tensor(outputs[0]['index']).flatten().astype(np.float32)
+        if result.shape != (self.config.embedding_dim,) or not np.all(np.isfinite(result)):
+          raise ValueError('Mapper produced invalid/nonfinite output')
+        with np.errstate(over='ignore', under='ignore', invalid='ignore'):
+          norm = np.linalg.norm(result)
+        if not np.isfinite(norm) or norm <= 0:
+          raise ValueError('Mapper produced zero or invalid float32 L2 norm')
+        values.append(result / norm if normalize else result)
+    return np.asarray(values, dtype=np.float32).reshape(text_embeddings.shape)
+
   def _embed_batch_text(
       self,
       batch_text: BatchText,
@@ -481,24 +548,7 @@ class MusicCoCa(MusicCoCaBase):
       emb = emb.flatten().astype(np.float32)
 
       if use_mapper:
-        mapper = self._mapper
-        mapper_input_details = mapper.get_input_details()
-        mapper_output_details = mapper.get_output_details()
-        rng = np.random.RandomState(seed)
-        noise = rng.randn(*emb.shape).astype(np.float32)
-        mapper.set_tensor(
-            mapper_input_details[0]['index'],
-            emb.reshape(mapper_input_details[0]['shape']),
-        )
-        mapper.set_tensor(
-            mapper_input_details[1]['index'],
-            noise.reshape(mapper_input_details[1]['shape']),
-        )
-        mapper.invoke()
-        emb = mapper.get_tensor(
-            mapper_output_details[0]['index']
-        ).flatten().astype(np.float32)
-        emb = emb / np.linalg.norm(emb)
+        emb = self.map_text_embeddings(emb, seed=seed, normalize=True)
 
       embeddings.append(emb)
 

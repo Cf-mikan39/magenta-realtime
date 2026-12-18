@@ -1,0 +1,2172 @@
+{
+  "kind": "genre",
+  "native_classes": [
+    "60s",
+    "70s",
+    "80s",
+    "90s",
+    "acidjazz",
+    "alternative",
+    "alternativerock",
+    "ambient",
+    "atmospheric",
+    "blues",
+    "bluesrock",
+    "bossanova",
+    "breakbeat",
+    "celtic",
+    "chanson",
+    "chillout",
+    "choir",
+    "classical",
+    "classicrock",
+    "club",
+    "contemporary",
+    "country",
+    "dance",
+    "darkambient",
+    "darkwave",
+    "deephouse",
+    "disco",
+    "downtempo",
+    "drumnbass",
+    "dub",
+    "dubstep",
+    "easylistening",
+    "edm",
+    "electronic",
+    "electronica",
+    "electropop",
+    "ethno",
+    "eurodance",
+    "experimental",
+    "folk",
+    "funk",
+    "fusion",
+    "groove",
+    "grunge",
+    "hard",
+    "hardrock",
+    "hiphop",
+    "house",
+    "idm",
+    "improvisation",
+    "indie",
+    "industrial",
+    "instrumentalpop",
+    "instrumentalrock",
+    "jazz",
+    "jazzfusion",
+    "latin",
+    "lounge",
+    "medieval",
+    "metal",
+    "minimal",
+    "newage",
+    "newwave",
+    "orchestral",
+    "pop",
+    "popfolk",
+    "poprock",
+    "postrock",
+    "progressive",
+    "psychedelic",
+    "punkrock",
+    "rap",
+    "reggae",
+    "rnb",
+    "rock",
+    "rocknroll",
+    "singersongwriter",
+    "soul",
+    "soundtrack",
+    "swing",
+    "symphonic",
+    "synthpop",
+    "techno",
+    "trance",
+    "triphop",
+    "world",
+    "worldfusion"
+  ],
+  "strict": {
+    "classes": [
+      "60s",
+      "70s",
+      "80s",
+      "90s",
+      "acidjazz",
+      "alternative",
+      "alternativerock",
+      "ambient",
+      "atmospheric",
+      "blues",
+      "bluesrock",
+      "bossanova",
+      "breakbeat",
+      "celtic",
+      "chanson",
+      "chillout",
+      "choir",
+      "classical",
+      "classicrock",
+      "club",
+      "contemporary",
+      "country",
+      "dance",
+      "darkambient",
+      "darkwave",
+      "deephouse",
+      "disco",
+      "downtempo",
+      "drumnbass",
+      "dub",
+      "dubstep",
+      "easylistening",
+      "edm",
+      "electronic",
+      "electronica",
+      "electropop",
+      "ethno",
+      "eurodance",
+      "experimental",
+      "folk",
+      "funk",
+      "fusion",
+      "groove",
+      "grunge",
+      "hard",
+      "hardrock",
+      "hiphop",
+      "house",
+      "idm",
+      "improvisation",
+      "indie",
+      "industrial",
+      "instrumentalpop",
+      "instrumentalrock",
+      "jazz",
+      "jazzfusion",
+      "latin",
+      "lounge",
+      "medieval",
+      "metal",
+      "minimal",
+      "newage",
+      "newwave",
+      "orchestral",
+      "pop",
+      "popfolk",
+      "poprock",
+      "postrock",
+      "progressive",
+      "psychedelic",
+      "punkrock",
+      "rap",
+      "reggae",
+      "rnb",
+      "rock",
+      "rocknroll",
+      "singersongwriter",
+      "soul",
+      "soundtrack",
+      "swing",
+      "symphonic",
+      "synthpop",
+      "techno",
+      "trance",
+      "triphop",
+      "world",
+      "worldfusion"
+    ],
+    "mappings": {
+      "Afrobeat": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Ambient": {
+        "labels": [
+          "ambient"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Ambient Electronic": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Americana": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Asia-Far East": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Avant-Garde": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Balkan": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Big Band/Swing": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bigbeat": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Black-Metal": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bluegrass": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Blues": {
+        "labels": [
+          "blues"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bollywood": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Breakbeat": {
+        "labels": [
+          "breakbeat"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Breakcore - Hard": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Celtic": {
+        "labels": [
+          "celtic"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Chamber Music": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Chill-out": {
+        "labels": [
+          "chillout"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Chiptune": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Choral Music": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Composed Music": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Contemporary Classical": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Country & Western": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Death-Metal": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Deep Funk": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Disco": {
+        "labels": [
+          "disco"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Downtempo": {
+        "labels": [
+          "downtempo"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Drone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Drum & Bass": {
+        "labels": [
+          "drumnbass"
+        ],
+        "relation": "explicit_synonym",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Dubstep": {
+        "labels": [
+          "dubstep"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Easy Listening": {
+        "labels": [
+          "easylistening"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Electroacoustic": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Flamenco": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Folk": {
+        "labels": [
+          "folk"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Free-Jazz": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Funk": {
+        "labels": [
+          "funk"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Garage": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Gospel": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Grindcore": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Hardcore": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Hip-Hop Beats": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "House": {
+        "labels": [
+          "house"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "IDM": {
+        "labels": [
+          "idm"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Indie-Rock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Industrial": {
+        "labels": [
+          "industrial"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Instrumental": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Jazz": {
+        "labels": [
+          "jazz"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Kid-Friendly": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Klezmer": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Krautrock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Lo-Fi": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Loud-Rock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Lounge": {
+        "labels": [
+          "lounge"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Metal": {
+        "labels": [
+          "metal"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Minimal Electronic": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Minimalism": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Modern Jazz": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "N. Indian Traditional": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "New Age": {
+        "labels": [
+          "newage"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "No Wave": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Noise": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Noise-Rock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Nu-Jazz": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Polka": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Post-Punk": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Post-Rock": {
+        "labels": [
+          "postrock"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Power-Pop": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Progressive": {
+        "labels": [
+          "progressive"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Punk": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Rock": {
+        "labels": [
+          "rock"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Rock Opera": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Rockabilly": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Salsa": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Shoegaze": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Singer-Songwriter": {
+        "labels": [
+          "singersongwriter"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Sludge": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Sound Collage": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Soundtrack": {
+        "labels": [
+          "soundtrack"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Space-Rock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Symphony": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Synth Pop": {
+        "labels": [
+          "synthpop"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Tango": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Techno": {
+        "labels": [
+          "techno"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Thrash": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Trip-Hop": {
+        "labels": [
+          "triphop"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      }
+    }
+  },
+  "legacy": {
+    "classes": [
+      "60s",
+      "70s",
+      "80s",
+      "90s",
+      "acidjazz",
+      "alternative",
+      "alternativerock",
+      "ambient",
+      "atmospheric",
+      "blues",
+      "bluesrock",
+      "bossanova",
+      "breakbeat",
+      "celtic",
+      "chanson",
+      "chillout",
+      "choir",
+      "classical",
+      "classicrock",
+      "club",
+      "contemporary",
+      "country",
+      "dance",
+      "darkambient",
+      "darkwave",
+      "deephouse",
+      "disco",
+      "downtempo",
+      "drumnbass",
+      "dub",
+      "dubstep",
+      "easylistening",
+      "edm",
+      "electronic",
+      "electronica",
+      "electropop",
+      "ethno",
+      "eurodance",
+      "experimental",
+      "folk",
+      "funk",
+      "fusion",
+      "groove",
+      "grunge",
+      "hard",
+      "hardrock",
+      "hiphop",
+      "house",
+      "idm",
+      "improvisation",
+      "indie",
+      "industrial",
+      "instrumentalpop",
+      "instrumentalrock",
+      "jazz",
+      "jazzfusion",
+      "latin",
+      "lounge",
+      "medieval",
+      "metal",
+      "minimal",
+      "newage",
+      "newwave",
+      "orchestral",
+      "pop",
+      "popfolk",
+      "poprock",
+      "postrock",
+      "progressive",
+      "psychedelic",
+      "punkrock",
+      "rap",
+      "reggae",
+      "rnb",
+      "rock",
+      "rocknroll",
+      "singersongwriter",
+      "soul",
+      "soundtrack",
+      "swing",
+      "symphonic",
+      "synthpop",
+      "techno",
+      "trance",
+      "triphop",
+      "world",
+      "worldfusion"
+    ],
+    "mappings": {
+      "Afrobeat": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Ambient": {
+        "labels": [
+          "ambient"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Ambient Electronic": {
+        "labels": [
+          "electronic"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Americana": {
+        "labels": [
+          "country"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Asia-Far East": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Avant-Garde": {
+        "labels": [
+          "experimental"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Balkan": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Big Band/Swing": {
+        "labels": [
+          "swing"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Bigbeat": {
+        "labels": [
+          "breakbeat"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Black-Metal": {
+        "labels": [
+          "metal"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Bluegrass": {
+        "labels": [
+          "country"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Blues": {
+        "labels": [
+          "blues"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Bollywood": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Breakbeat": {
+        "labels": [
+          "breakbeat"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Breakcore - Hard": {
+        "labels": [
+          "breakbeat"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Celtic": {
+        "labels": [
+          "celtic"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Chamber Music": {
+        "labels": [
+          "classical"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Chill-out": {
+        "labels": [
+          "chillout"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Chiptune": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Choral Music": {
+        "labels": [
+          "choir"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Composed Music": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Contemporary Classical": {
+        "labels": [
+          "classical"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Country & Western": {
+        "labels": [
+          "country"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Death-Metal": {
+        "labels": [
+          "metal"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Deep Funk": {
+        "labels": [
+          "funk"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Disco": {
+        "labels": [
+          "disco"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Downtempo": {
+        "labels": [
+          "downtempo"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Drone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Drum & Bass": {
+        "labels": [
+          "drumnbass"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Dubstep": {
+        "labels": [
+          "dubstep"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Easy Listening": {
+        "labels": [
+          "easylistening"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Electroacoustic": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Flamenco": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Folk": {
+        "labels": [
+          "folk"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Free-Jazz": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Funk": {
+        "labels": [
+          "funk"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Garage": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Gospel": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Grindcore": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Hardcore": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Hip-Hop Beats": {
+        "labels": [
+          "hiphop"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "House": {
+        "labels": [
+          "house"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "IDM": {
+        "labels": [
+          "idm"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Indie-Rock": {
+        "labels": [
+          "indie"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Industrial": {
+        "labels": [
+          "industrial"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Instrumental": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Jazz": {
+        "labels": [
+          "jazz"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Kid-Friendly": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Klezmer": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Krautrock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Lo-Fi": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Loud-Rock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Lounge": {
+        "labels": [
+          "lounge"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Metal": {
+        "labels": [
+          "metal"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Minimal Electronic": {
+        "labels": [
+          "minimal"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Minimalism": {
+        "labels": [
+          "minimal"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Modern Jazz": {
+        "labels": [
+          "jazz"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "N. Indian Traditional": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "New Age": {
+        "labels": [
+          "newage"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "No Wave": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Noise": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Noise-Rock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Nu-Jazz": {
+        "labels": [
+          "jazz"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Polka": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Post-Punk": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Post-Rock": {
+        "labels": [
+          "postrock"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Power-Pop": {
+        "labels": [
+          "pop"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Progressive": {
+        "labels": [
+          "progressive"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Punk": {
+        "labels": [
+          "punkrock"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Rock": {
+        "labels": [
+          "rock"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Rock Opera": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Rockabilly": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Salsa": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Shoegaze": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Singer-Songwriter": {
+        "labels": [
+          "singersongwriter"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Sludge": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Sound Collage": {
+        "labels": [
+          "experimental"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Soundtrack": {
+        "labels": [
+          "soundtrack"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Space-Rock": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Symphony": {
+        "labels": [
+          "symphonic"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Synth Pop": {
+        "labels": [
+          "synthpop"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Tango": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Techno": {
+        "labels": [
+          "techno"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Thrash": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Trip-Hop": {
+        "labels": [
+          "triphop"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      }
+    }
+  },
+  "family": {
+    "classes": [
+      "60s",
+      "70s",
+      "80s",
+      "90s",
+      "ambient_newage",
+      "blues_soul_funk",
+      "chillout",
+      "classical_orchestral",
+      "contemporary",
+      "country",
+      "easylistening",
+      "electronic",
+      "experimental",
+      "folk_world",
+      "hiphop",
+      "improvisation",
+      "jazz",
+      "lounge",
+      "metal",
+      "pop",
+      "reggae",
+      "rock",
+      "soundtrack"
+    ],
+    "mappings": {
+      "Afrobeat": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Ambient": {
+        "labels": [
+          "ambient_newage"
+        ],
+        "native_bridge": [
+          "ambient"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Ambient Electronic": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "electronic"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Americana": {
+        "labels": [
+          "country"
+        ],
+        "native_bridge": [
+          "country"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Asia-Far East": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Avant-Garde": {
+        "labels": [
+          "experimental"
+        ],
+        "native_bridge": [
+          "experimental"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Balkan": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Big Band/Swing": {
+        "labels": [
+          "jazz"
+        ],
+        "native_bridge": [
+          "swing"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bigbeat": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "breakbeat"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Black-Metal": {
+        "labels": [
+          "metal"
+        ],
+        "native_bridge": [
+          "metal"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bluegrass": {
+        "labels": [
+          "country"
+        ],
+        "native_bridge": [
+          "country"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Blues": {
+        "labels": [
+          "blues_soul_funk"
+        ],
+        "native_bridge": [
+          "blues"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bollywood": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Breakbeat": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "breakbeat"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Breakcore - Hard": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "breakbeat"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Celtic": {
+        "labels": [
+          "folk_world"
+        ],
+        "native_bridge": [
+          "celtic"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Chamber Music": {
+        "labels": [
+          "classical_orchestral"
+        ],
+        "native_bridge": [
+          "classical"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Chill-out": {
+        "labels": [
+          "chillout"
+        ],
+        "native_bridge": [
+          "chillout"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Chiptune": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [],
+        "relation": "family_proxy",
+        "reason": "Broad electronic family only; native Chiptune remains unsupported"
+      },
+      "Choral Music": {
+        "labels": [
+          "classical_orchestral"
+        ],
+        "native_bridge": [
+          "choir"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Composed Music": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Contemporary Classical": {
+        "labels": [
+          "classical_orchestral"
+        ],
+        "native_bridge": [
+          "classical"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Country & Western": {
+        "labels": [
+          "country"
+        ],
+        "native_bridge": [
+          "country"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Death-Metal": {
+        "labels": [
+          "metal"
+        ],
+        "native_bridge": [
+          "metal"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Deep Funk": {
+        "labels": [
+          "blues_soul_funk"
+        ],
+        "native_bridge": [
+          "funk"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Disco": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "disco"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Downtempo": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "downtempo"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Drone": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Drum & Bass": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "drumnbass"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Dubstep": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "dubstep"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Easy Listening": {
+        "labels": [
+          "easylistening"
+        ],
+        "native_bridge": [
+          "easylistening"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Electroacoustic": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Flamenco": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Folk": {
+        "labels": [
+          "folk_world"
+        ],
+        "native_bridge": [
+          "folk"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Free-Jazz": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Funk": {
+        "labels": [
+          "blues_soul_funk"
+        ],
+        "native_bridge": [
+          "funk"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Garage": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Gospel": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Grindcore": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Hardcore": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Hip-Hop Beats": {
+        "labels": [
+          "hiphop"
+        ],
+        "native_bridge": [
+          "hiphop"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "House": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "house"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "IDM": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "idm"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Indie-Rock": {
+        "labels": [
+          "rock"
+        ],
+        "native_bridge": [
+          "indie"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Industrial": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "industrial"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Instrumental": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Jazz": {
+        "labels": [
+          "jazz"
+        ],
+        "native_bridge": [
+          "jazz"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Kid-Friendly": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Klezmer": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Krautrock": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Lo-Fi": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Loud-Rock": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Lounge": {
+        "labels": [
+          "lounge"
+        ],
+        "native_bridge": [
+          "lounge"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Metal": {
+        "labels": [
+          "metal"
+        ],
+        "native_bridge": [
+          "metal"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Minimal Electronic": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "minimal"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Minimalism": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "minimal"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Modern Jazz": {
+        "labels": [
+          "jazz"
+        ],
+        "native_bridge": [
+          "jazz"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "N. Indian Traditional": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "New Age": {
+        "labels": [
+          "ambient_newage"
+        ],
+        "native_bridge": [
+          "newage"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "No Wave": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Noise": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Noise-Rock": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Nu-Jazz": {
+        "labels": [
+          "jazz"
+        ],
+        "native_bridge": [
+          "jazz"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Polka": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Post-Punk": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Post-Rock": {
+        "labels": [
+          "rock"
+        ],
+        "native_bridge": [
+          "postrock"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Power-Pop": {
+        "labels": [
+          "pop"
+        ],
+        "native_bridge": [
+          "pop"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Progressive": {
+        "labels": [
+          "rock"
+        ],
+        "native_bridge": [
+          "progressive"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Punk": {
+        "labels": [
+          "rock"
+        ],
+        "native_bridge": [
+          "punkrock"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Rock": {
+        "labels": [
+          "rock"
+        ],
+        "native_bridge": [
+          "rock"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Rock Opera": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Rockabilly": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Salsa": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Shoegaze": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Singer-Songwriter": {
+        "labels": [
+          "pop"
+        ],
+        "native_bridge": [
+          "singersongwriter"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Sludge": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Sound Collage": {
+        "labels": [
+          "experimental"
+        ],
+        "native_bridge": [
+          "experimental"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Soundtrack": {
+        "labels": [
+          "soundtrack"
+        ],
+        "native_bridge": [
+          "soundtrack"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Space-Rock": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Symphony": {
+        "labels": [
+          "classical_orchestral"
+        ],
+        "native_bridge": [
+          "symphonic"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Synth Pop": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "synthpop"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Tango": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Techno": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "techno"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Thrash": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Trip-Hop": {
+        "labels": [
+          "electronic"
+        ],
+        "native_bridge": [
+          "triphop"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      }
+    },
+    "members": {
+      "ambient_newage": [
+        "ambient",
+        "atmospheric",
+        "darkambient",
+        "newage"
+      ],
+      "electronic": [
+        "electronic",
+        "electronica",
+        "edm",
+        "dance",
+        "club",
+        "house",
+        "deephouse",
+        "techno",
+        "trance",
+        "drumnbass",
+        "breakbeat",
+        "dubstep",
+        "downtempo",
+        "idm",
+        "electropop",
+        "eurodance",
+        "triphop",
+        "synthpop",
+        "disco",
+        "industrial",
+        "darkwave",
+        "minimal"
+      ],
+      "classical_orchestral": [
+        "classical",
+        "orchestral",
+        "symphonic",
+        "choir",
+        "medieval"
+      ],
+      "jazz": [
+        "jazz",
+        "jazzfusion",
+        "fusion",
+        "acidjazz",
+        "swing",
+        "bossanova"
+      ],
+      "rock": [
+        "rock",
+        "alternativerock",
+        "classicrock",
+        "bluesrock",
+        "hardrock",
+        "instrumentalrock",
+        "rocknroll",
+        "punkrock",
+        "postrock",
+        "progressive",
+        "psychedelic",
+        "grunge",
+        "indie",
+        "alternative",
+        "newwave",
+        "poprock"
+      ],
+      "metal": [
+        "metal",
+        "hard"
+      ],
+      "pop": [
+        "pop",
+        "instrumentalpop",
+        "popfolk",
+        "singersongwriter"
+      ],
+      "folk_world": [
+        "folk",
+        "ethno",
+        "world",
+        "worldfusion",
+        "celtic",
+        "latin",
+        "chanson"
+      ],
+      "blues_soul_funk": [
+        "blues",
+        "soul",
+        "rnb",
+        "funk",
+        "groove"
+      ],
+      "hiphop": [
+        "hiphop",
+        "rap"
+      ],
+      "reggae": [
+        "reggae",
+        "dub"
+      ],
+      "60s": [
+        "60s"
+      ],
+      "70s": [
+        "70s"
+      ],
+      "80s": [
+        "80s"
+      ],
+      "90s": [
+        "90s"
+      ],
+      "chillout": [
+        "chillout"
+      ],
+      "contemporary": [
+        "contemporary"
+      ],
+      "country": [
+        "country"
+      ],
+      "easylistening": [
+        "easylistening"
+      ],
+      "experimental": [
+        "experimental"
+      ],
+      "improvisation": [
+        "improvisation"
+      ],
+      "lounge": [
+        "lounge"
+      ],
+      "soundtrack": [
+        "soundtrack"
+      ]
+    },
+    "pooling": "max of native Sigmoid scores; no probability calibration"
+  },
+  "limitations": [
+    "Family proxies are coarser and have different chance levels; never compare their hit rate directly with strict accuracy.",
+    "Bass is an intentionally broad register family; bowed double bass belongs here, not bowed_strings.",
+    "Rhodes is a specific electric piano; synth pad/lead are not acoustic piano. Acoustic/electric guitar remain distinct in strict mapping.",
+    "Drums and drum machine, bowed instruments, keyboard timbres, and brass/woodwinds lose subtype distinctions in family reporting.",
+    "Unsupported Train vocabulary and unseen Validation names remain explicit, never score zero."
+  ]
+}

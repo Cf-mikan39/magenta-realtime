@@ -1,0 +1,57 @@
+{
+  "image_encoder": null,
+  "models": {
+    "clip": "../../../../models/CLIP/clip-vit-base-patch32",
+    "imagebind": "../../../../models/ImageBind/imagebind_huge.pth",
+    "musiccoca": null
+  },
+  "target_normalization": "raw",
+  "training_output_normalization": "none",
+  "projection": {
+    "hidden_dim": 1024,
+    "output_dim": 768,
+    "activation": "gelu",
+    "dropout": 0.1,
+    "layer_norm": false
+  },
+  "loss": {
+    "mse_weight": 1.0,
+    "cosine_weight": 0.1,
+    "norm_weight": 0.0
+  },
+  "training": {
+    "optimizer": "adamw",
+    "weight_decay": 0.0001,
+    "epochs": 50,
+    "batch_size": 64,
+    "learning_rate": 0.0001,
+    "patience": 10,
+    "seed": 42,
+    "num_threads": 4
+  },
+  "wandb": {
+    "enabled": true,
+    "project": "mrt2-image-audio-projection",
+    "entity": null,
+    "name": "art2mus_C0_ctr0_seed42",
+    "group": "art2mus_contrastive_ablation_seed42_v1",
+    "tags": [
+      "Art2Mus",
+      "raw",
+      "seed42",
+      "Contrastive-ablation",
+      "C0",
+      "ctr0"
+    ],
+    "mode": "online",
+    "log_model": false,
+    "resume": "new"
+  },
+  "contrastive": {
+    "weight": 0.0,
+    "temperature": 0.07,
+    "direction": "image_to_audio",
+    "positive_mode": "known_pairs",
+    "gradient_diagnostics": true
+  }
+}

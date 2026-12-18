@@ -1,0 +1,7 @@
+# Install in ../.venv-h1-metrics, never modify MRT2/Projection environments.
+# AGENTS22: installed and smoke-verified under Python 3.11.14.
+numpy==1.26.4
+scipy==1.13.1
+soundfile==0.12.1
+matplotlib==3.8.4
+resampy==0.4.3

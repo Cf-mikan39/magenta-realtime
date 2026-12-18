@@ -1,0 +1,14 @@
+# AGENTS22: single evaluation environment (Python 3.11).
+# CUDA Torch wheels are installed by setup_h1_audio_metrics.py from pytorch.org.
+numpy==1.26.4
+scipy==1.13.1
+soundfile==0.12.1
+matplotlib==3.8.4
+resampy==0.4.3
+essentia-tensorflow==2.1b6.dev1389
+laion-clap==1.1.7
+transformers==4.40.2
+timm==0.4.12
+librosa==0.10.2.post1
+pandas==2.2.3
+setuptools<81

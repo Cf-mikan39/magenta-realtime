@@ -1,0 +1,14 @@
+{
+  "start_seconds": 0,
+  "seconds": 20,
+  "policy": "fixed_gain",
+  "gain": 0.125,
+  "max_model_input_peak": 1.0,
+  "mono": "arithmetic channel mean",
+  "resample": "scipy resample_poly kaiser5",
+  "loudness_normalization": false,
+  "short_audio": "fail, no padding",
+  "silent_rms_threshold": 1e-06,
+  "provisional": true,
+  "note": "Validate interval/range on saved Validation before freeze. Reject out-of-range; never adapt gain to Test scores."
+}

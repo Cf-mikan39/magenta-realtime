@@ -1,0 +1,29 @@
+{
+  "phase1": "outputs/projection/museva_direct_text_phase1_01",
+  "output": "outputs/generation/museva_direct_text_phase2_01",
+  "smoke_output": "outputs/generation/museva_direct_text_phase2_smoke_01",
+  "report": "docs/museva_direct_text_phase2_pilot_results_20261111.md",
+  "smoke_report": "docs/museva_direct_text_phase2_pilot_smoke_20261111.md",
+  "projection_python": "../.venv-projection/bin/python",
+  "musiccoca": "/path/to/mrt2-assets/resources/musiccoca",
+  "mrt2_checkpoint": "/path/to/mrt2-assets/checkpoints/mrt2_small.safetensors",
+  "mrt2_checkpoint_sha256": "5dd1cbc7c606c512c21de0bcb04d4818bf0a3b873d7cbb9d1556d67d3b034de3",
+  "image_count": 10,
+  "selection_seed": 42,
+  "blind_seed": 20261111,
+  "seconds": 20,
+  "smoke_seconds": 2,
+  "mapper_seed": 0,
+  "generation_seed": 0,
+  "generation": {
+    "size": "mrt2_small",
+    "temperature": 1.1,
+    "top_k": 50,
+    "cfg_musiccoca": 1.6,
+    "cfg_notes": 2.4,
+    "cfg_drums": 4.0,
+    "musiccoca_masked_tail_levels": 6,
+    "num_cfgs": 2,
+    "int16_outputs": false
+  }
+}

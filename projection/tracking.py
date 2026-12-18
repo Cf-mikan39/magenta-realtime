@@ -42,6 +42,9 @@ def training_run_config(config, image, audio, model_config, device):
       "image_model": public_contract(image.manifest["contract"]),
       "audio_model": public_contract(audio.manifest["contract"])}
   identity = deepcopy(data)
+  if config.get("contrastive", {}).get("weight", 0.) or config.get("contrastive", {}).get("gradient_diagnostics", False):
+    data["contrastive"] = deepcopy(config["contrastive"])
+    identity["contrastive"] = deepcopy(config["contrastive"])
   identity["training"].pop("epochs")
   data["training_signature"] = fingerprint(identity)
   return data

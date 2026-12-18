@@ -1,0 +1,7 @@
+{
+  "policy": "global_gain",
+  "peak_target": 0.95,
+  "seed": 20261127,
+  "normalize_individual_loudness": false,
+  "blind_private_key": "outside public folder"
+}

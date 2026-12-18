@@ -1,0 +1,12 @@
+{
+  "schema": "h1_performance_v1",
+  "sample_interval_seconds": 1.0,
+  "query_timeout_seconds": 3.0,
+  "ollama_ps_enabled": true,
+  "clock": "time.perf_counter_ns",
+  "timing_storage_unit": "seconds",
+  "memory_backend": "nvidia-smi/NVML driver query",
+  "gpu_scope": "all visible GPUs; driver compute-process memory separate from device-wide memory",
+  "synchronization": "none added to inference or JAX streaming steps",
+  "scope": "H1 sequential auxiliary evidence; not H4 concurrent realtime validation"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "h4_realtime_v1",
+  "output": "outputs/evaluation/h4_realtime_20261215_01",
+  "parent": "outputs/evaluation/h1_multimodal_01/registration.json",
+  "h3": "outputs/evaluation/h3_stability_20261214_02",
+  "seed": 20261215,
+  "methods": ["V1", "V2", "V3", "D1", "D2", "D3", "D4"],
+  "local_methods": ["V2", "V3", "D1", "D2", "D3", "D4"],
+  "python_browser": "../.venv-h4-browser/bin/python",
+  "browser_path": "../models/h4_browser",
+  "gpu_interval_seconds": 0.05,
+  "static_warmup": 3,
+  "static_repeats": 10,
+  "pilot": {"seconds": 60, "interval_seconds": 15, "repeats": 1},
+  "main": {"seconds": 120, "interval_seconds": 5, "repeats": 2},
+  "server": {"host": "127.0.0.1", "port": 8027, "buffer_frames": 3, "prime_frames": 3},
+  "gemini": {"min_interval_seconds": 1, "timeout_seconds": 120, "pricing_input_usd_per_million": null, "pricing_output_usd_per_million": null},
+  "instrumentation": true
+}

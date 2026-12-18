@@ -1,0 +1,1755 @@
+{
+  "kind": "instrument",
+  "native_classes": [
+    "accordion",
+    "acousticbassguitar",
+    "acousticguitar",
+    "bass",
+    "beat",
+    "bell",
+    "bongo",
+    "brass",
+    "cello",
+    "clarinet",
+    "classicalguitar",
+    "computer",
+    "doublebass",
+    "drummachine",
+    "drums",
+    "electricguitar",
+    "electricpiano",
+    "flute",
+    "guitar",
+    "harmonica",
+    "harp",
+    "horn",
+    "keyboard",
+    "oboe",
+    "orchestra",
+    "organ",
+    "pad",
+    "percussion",
+    "piano",
+    "pipeorgan",
+    "rhodes",
+    "sampler",
+    "saxophone",
+    "strings",
+    "synthesizer",
+    "trombone",
+    "trumpet",
+    "viola",
+    "violin",
+    "voice"
+  ],
+  "strict": {
+    "classes": [
+      "accordion",
+      "acousticbassguitar",
+      "acousticguitar",
+      "bass",
+      "beat",
+      "bell",
+      "bongo",
+      "brass",
+      "cello",
+      "clarinet",
+      "classicalguitar",
+      "computer",
+      "doublebass",
+      "drummachine",
+      "drums",
+      "electricguitar",
+      "electricpiano",
+      "flute",
+      "guitar",
+      "harmonica",
+      "harp",
+      "horn",
+      "keyboard",
+      "oboe",
+      "orchestra",
+      "organ",
+      "pad",
+      "percussion",
+      "piano",
+      "pipeorgan",
+      "rhodes",
+      "sampler",
+      "saxophone",
+      "strings",
+      "synthesizer",
+      "trombone",
+      "trumpet",
+      "viola",
+      "violin",
+      "voice"
+    ],
+    "mappings": {
+      "Accordion": {
+        "labels": [
+          "accordion"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Acoustic guitar": {
+        "labels": [
+          "acousticguitar"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Alto saxophone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bagpipes": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Banjo": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bass (instrument role)": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bass drum": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bass guitar": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Bassoon": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Brass instrument": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Cello": {
+        "labels": [
+          "cello"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Change ringing (campanology)": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Chime": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Choir": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Church bell": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Clarinet": {
+        "labels": [
+          "clarinet"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Clavinet": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Cowbell": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Crash cymbal": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Cymbal": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Didgeridoo": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Double bass": {
+        "labels": [
+          "doublebass"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Drum": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Drum kit": {
+        "labels": [
+          "drums"
+        ],
+        "relation": "explicit_synonym",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Drum machine": {
+        "labels": [
+          "drummachine"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Electric guitar": {
+        "labels": [
+          "electricguitar"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Electric piano": {
+        "labels": [
+          "electricpiano"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Electronic organ": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Flute": {
+        "labels": [
+          "flute"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "French horn": {
+        "labels": [
+          "horn"
+        ],
+        "relation": "explicit_synonym",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Glockenspiel": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Gong": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Hammond organ": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Harmonica": {
+        "labels": [
+          "harmonica"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Harp": {
+        "labels": [
+          "harp"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Harpsichord": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Hi-hat": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Jingle bell": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Mandolin": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Maraca": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Marimba, xylophone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Mellotron": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Oboe": {
+        "labels": [
+          "oboe"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Orchestra": {
+        "labels": [
+          "orchestra"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Organ": {
+        "labels": [
+          "organ"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Percussion": {
+        "labels": [
+          "percussion"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Piano": {
+        "labels": [
+          "piano"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Pizzicato": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Rattle (instrument)": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Rhodes piano": {
+        "labels": [
+          "rhodes"
+        ],
+        "relation": "explicit_synonym",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Rimshot": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Sampler": {
+        "labels": [
+          "sampler"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Saxophone": {
+        "labels": [
+          "saxophone"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Scratching (performance technique)": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Shofar": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Singing bowl": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Sitar": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Snare drum": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Soprano saxophone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Steel guitar, slide guitar": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Steelpan": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "String section": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Strum": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Synthesizer": {
+        "labels": [
+          "synthesizer"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Tabla": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Tambourine": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Theremin": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Timpani": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Trombone": {
+        "labels": [
+          "trombone"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Trumpet": {
+        "labels": [
+          "trumpet"
+        ],
+        "relation": "orthographic",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Tubular bells": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Tuning fork": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Ukulele": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Vibraphone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Violin, fiddle": {
+        "labels": [
+          "violin"
+        ],
+        "relation": "explicit_synonym",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Wind chime": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Wood block": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      },
+      "Zither": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "Exact native class/orthography or documented alias; no prediction-based reassignment"
+      }
+    }
+  },
+  "legacy": {
+    "classes": [
+      "accordion",
+      "acousticbassguitar",
+      "acousticguitar",
+      "bass",
+      "beat",
+      "bell",
+      "bongo",
+      "brass",
+      "cello",
+      "clarinet",
+      "classicalguitar",
+      "computer",
+      "doublebass",
+      "drummachine",
+      "drums",
+      "electricguitar",
+      "electricpiano",
+      "flute",
+      "guitar",
+      "harmonica",
+      "harp",
+      "horn",
+      "keyboard",
+      "oboe",
+      "orchestra",
+      "organ",
+      "pad",
+      "percussion",
+      "piano",
+      "pipeorgan",
+      "rhodes",
+      "sampler",
+      "saxophone",
+      "strings",
+      "synthesizer",
+      "trombone",
+      "trumpet",
+      "viola",
+      "violin",
+      "voice"
+    ],
+    "mappings": {
+      "Accordion": {
+        "labels": [
+          "accordion"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Acoustic guitar": {
+        "labels": [
+          "acousticguitar"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Alto saxophone": {
+        "labels": [
+          "saxophone"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Bagpipes": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Banjo": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Bass (instrument role)": {
+        "labels": [
+          "bass"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Bass drum": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Bass guitar": {
+        "labels": [
+          "bass"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Bassoon": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Brass instrument": {
+        "labels": [
+          "brass"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Cello": {
+        "labels": [
+          "cello"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Change ringing (campanology)": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Chime": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Choir": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Church bell": {
+        "labels": [
+          "bell"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Clarinet": {
+        "labels": [
+          "clarinet"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Clavinet": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Cowbell": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Crash cymbal": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Cymbal": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Didgeridoo": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Double bass": {
+        "labels": [
+          "doublebass"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Drum": {
+        "labels": [
+          "drums"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Drum kit": {
+        "labels": [
+          "drums"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Drum machine": {
+        "labels": [
+          "drummachine"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Electric guitar": {
+        "labels": [
+          "electricguitar"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Electric piano": {
+        "labels": [
+          "electricpiano"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Electronic organ": {
+        "labels": [
+          "organ"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Flute": {
+        "labels": [
+          "flute"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "French horn": {
+        "labels": [
+          "horn"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Glockenspiel": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Gong": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Hammond organ": {
+        "labels": [
+          "organ"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Harmonica": {
+        "labels": [
+          "harmonica"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Harp": {
+        "labels": [
+          "harp"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Harpsichord": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Hi-hat": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Jingle bell": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Mandolin": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Maraca": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Marimba, xylophone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Mellotron": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Oboe": {
+        "labels": [
+          "oboe"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Orchestra": {
+        "labels": [
+          "orchestra"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Organ": {
+        "labels": [
+          "organ"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Percussion": {
+        "labels": [
+          "percussion"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Piano": {
+        "labels": [
+          "piano"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Pizzicato": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Rattle (instrument)": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Rhodes piano": {
+        "labels": [
+          "rhodes"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Rimshot": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Sampler": {
+        "labels": [
+          "sampler"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Saxophone": {
+        "labels": [
+          "saxophone"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Scratching (performance technique)": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Shofar": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Singing bowl": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Sitar": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Snare drum": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Soprano saxophone": {
+        "labels": [
+          "saxophone"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Steel guitar, slide guitar": {
+        "labels": [
+          "guitar"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Steelpan": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "String section": {
+        "labels": [
+          "strings"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Strum": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Synthesizer": {
+        "labels": [
+          "synthesizer"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Tabla": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Tambourine": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Theremin": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Timpani": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Trombone": {
+        "labels": [
+          "trombone"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Trumpet": {
+        "labels": [
+          "trumpet"
+        ],
+        "relation": "exact_or_orthographic",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Tubular bells": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Tuning fork": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Ukulele": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Vibraphone": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Violin, fiddle": {
+        "labels": [
+          "violin"
+        ],
+        "relation": "broader_or_synonym",
+        "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+      },
+      "Wind chime": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Wood block": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      },
+      "Zither": {
+        "labels": [],
+        "relation": "unsupported",
+        "reason": "No unambiguous supported class; retain as unmapped"
+      }
+    }
+  },
+  "family": {
+    "classes": [
+      "bass",
+      "bell",
+      "bowed_strings",
+      "brass",
+      "computer",
+      "drums_percussion",
+      "free_reed",
+      "guitar",
+      "harp",
+      "orchestra",
+      "organ",
+      "piano_keyboard",
+      "sampler",
+      "synth",
+      "voice",
+      "woodwind"
+    ],
+    "mappings": {
+      "Accordion": {
+        "labels": [
+          "free_reed"
+        ],
+        "native_bridge": [
+          "accordion"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Acoustic guitar": {
+        "labels": [
+          "guitar"
+        ],
+        "native_bridge": [
+          "acousticguitar"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Alto saxophone": {
+        "labels": [
+          "woodwind"
+        ],
+        "native_bridge": [
+          "saxophone"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bagpipes": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Banjo": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bass (instrument role)": {
+        "labels": [
+          "bass"
+        ],
+        "native_bridge": [
+          "bass"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bass drum": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bass guitar": {
+        "labels": [
+          "bass"
+        ],
+        "native_bridge": [
+          "bass"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Bassoon": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Brass instrument": {
+        "labels": [
+          "brass"
+        ],
+        "native_bridge": [
+          "brass"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Cello": {
+        "labels": [
+          "bowed_strings"
+        ],
+        "native_bridge": [
+          "cello"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Change ringing (campanology)": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Chime": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Choir": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Church bell": {
+        "labels": [
+          "bell"
+        ],
+        "native_bridge": [
+          "bell"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Clarinet": {
+        "labels": [
+          "woodwind"
+        ],
+        "native_bridge": [
+          "clarinet"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Clavinet": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Cowbell": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Crash cymbal": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Cymbal": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Didgeridoo": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Double bass": {
+        "labels": [
+          "bass"
+        ],
+        "native_bridge": [
+          "doublebass"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Drum": {
+        "labels": [
+          "drums_percussion"
+        ],
+        "native_bridge": [
+          "drums"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Drum kit": {
+        "labels": [
+          "drums_percussion"
+        ],
+        "native_bridge": [
+          "drums"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Drum machine": {
+        "labels": [
+          "drums_percussion"
+        ],
+        "native_bridge": [
+          "drummachine"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Electric guitar": {
+        "labels": [
+          "guitar"
+        ],
+        "native_bridge": [
+          "electricguitar"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Electric piano": {
+        "labels": [
+          "piano_keyboard"
+        ],
+        "native_bridge": [
+          "electricpiano"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Electronic organ": {
+        "labels": [
+          "organ"
+        ],
+        "native_bridge": [
+          "organ"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Flute": {
+        "labels": [
+          "woodwind"
+        ],
+        "native_bridge": [
+          "flute"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "French horn": {
+        "labels": [
+          "brass"
+        ],
+        "native_bridge": [
+          "horn"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Glockenspiel": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Gong": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Hammond organ": {
+        "labels": [
+          "organ"
+        ],
+        "native_bridge": [
+          "organ"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Harmonica": {
+        "labels": [
+          "free_reed"
+        ],
+        "native_bridge": [
+          "harmonica"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Harp": {
+        "labels": [
+          "harp"
+        ],
+        "native_bridge": [
+          "harp"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Harpsichord": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Hi-hat": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Jingle bell": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Mandolin": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Maraca": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Marimba, xylophone": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Mellotron": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Oboe": {
+        "labels": [
+          "woodwind"
+        ],
+        "native_bridge": [
+          "oboe"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Orchestra": {
+        "labels": [
+          "orchestra"
+        ],
+        "native_bridge": [
+          "orchestra"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Organ": {
+        "labels": [
+          "organ"
+        ],
+        "native_bridge": [
+          "organ"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Percussion": {
+        "labels": [
+          "drums_percussion"
+        ],
+        "native_bridge": [
+          "percussion"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Piano": {
+        "labels": [
+          "piano_keyboard"
+        ],
+        "native_bridge": [
+          "piano"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Pizzicato": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Rattle (instrument)": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Rhodes piano": {
+        "labels": [
+          "piano_keyboard"
+        ],
+        "native_bridge": [
+          "rhodes"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Rimshot": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Sampler": {
+        "labels": [
+          "sampler"
+        ],
+        "native_bridge": [
+          "sampler"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Saxophone": {
+        "labels": [
+          "woodwind"
+        ],
+        "native_bridge": [
+          "saxophone"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Scratching (performance technique)": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Shofar": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Singing bowl": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Sitar": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Snare drum": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Soprano saxophone": {
+        "labels": [
+          "woodwind"
+        ],
+        "native_bridge": [
+          "saxophone"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Steel guitar, slide guitar": {
+        "labels": [
+          "guitar"
+        ],
+        "native_bridge": [
+          "guitar"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Steelpan": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "String section": {
+        "labels": [
+          "bowed_strings"
+        ],
+        "native_bridge": [
+          "strings"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Strum": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Synthesizer": {
+        "labels": [
+          "synth"
+        ],
+        "native_bridge": [
+          "synthesizer"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Tabla": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Tambourine": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Theremin": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Timpani": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Trombone": {
+        "labels": [
+          "brass"
+        ],
+        "native_bridge": [
+          "trombone"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Trumpet": {
+        "labels": [
+          "brass"
+        ],
+        "native_bridge": [
+          "trumpet"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Tubular bells": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Tuning fork": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Ukulele": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Vibraphone": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Violin, fiddle": {
+        "labels": [
+          "bowed_strings"
+        ],
+        "native_bridge": [
+          "violin"
+        ],
+        "relation": "family_proxy",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Wind chime": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Wood block": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      },
+      "Zither": {
+        "labels": [],
+        "native_bridge": [],
+        "relation": "unsupported",
+        "reason": "Predeclared analyst taxonomy, max score within family; not exact-class accuracy"
+      }
+    },
+    "members": {
+      "piano_keyboard": [
+        "piano",
+        "electricpiano",
+        "rhodes",
+        "keyboard"
+      ],
+      "guitar": [
+        "guitar",
+        "acousticguitar",
+        "classicalguitar",
+        "electricguitar"
+      ],
+      "bass": [
+        "bass",
+        "acousticbassguitar",
+        "doublebass"
+      ],
+      "bowed_strings": [
+        "strings",
+        "violin",
+        "viola",
+        "cello"
+      ],
+      "synth": [
+        "synthesizer",
+        "pad"
+      ],
+      "drums_percussion": [
+        "drums",
+        "drummachine",
+        "percussion",
+        "beat",
+        "bongo"
+      ],
+      "brass": [
+        "brass",
+        "horn",
+        "trumpet",
+        "trombone"
+      ],
+      "woodwind": [
+        "flute",
+        "clarinet",
+        "oboe",
+        "saxophone"
+      ],
+      "free_reed": [
+        "accordion",
+        "harmonica"
+      ],
+      "organ": [
+        "organ",
+        "pipeorgan"
+      ],
+      "bell": [
+        "bell"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "harp": [
+        "harp"
+      ],
+      "orchestra": [
+        "orchestra"
+      ],
+      "sampler": [
+        "sampler"
+      ],
+      "voice": [
+        "voice"
+      ]
+    },
+    "pooling": "max of native Sigmoid scores; no probability calibration"
+  },
+  "limitations": [
+    "Family proxies are coarser and have different chance levels; never compare their hit rate directly with strict accuracy.",
+    "Bass is an intentionally broad register family; bowed double bass belongs here, not bowed_strings.",
+    "Rhodes is a specific electric piano; synth pad/lead are not acoustic piano. Acoustic/electric guitar remain distinct in strict mapping.",
+    "Drums and drum machine, bowed instruments, keyboard timbres, and brass/woodwinds lose subtype distinctions in family reporting.",
+    "Unsupported Train vocabulary and unseen Validation names remain explicit, never score zero."
+  ]
+}

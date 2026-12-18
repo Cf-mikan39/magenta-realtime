@@ -13,6 +13,9 @@ DEFAULT = {
               "mode": "online", "log_model": False, "resume": "auto"},
     "target_normalization": "raw", "training_output_normalization": None,
     "loss": {"mse_weight": None, "cosine_weight": None, "norm_weight": 0.},
+    "contrastive": {"weight": 0., "temperature": .07,
+                    "direction": "image_to_audio", "positive_mode": "known_pairs",
+                    "gradient_diagnostics": False},
     "projection": {"hidden_dim": 1024, "activation": "gelu", "dropout": .1,
                    "layer_norm": False, "output_dim": 768},
     "training": {"learning_rate": .0001, "batch_size": 64, "epochs": 50,
@@ -71,6 +74,13 @@ def resolve_config(path=None, overrides=None, resume_config=None):
       sum(config["loss"].values()) == 0):
     raise ValueError("Loss weights must be finite, nonnegative and not all zero")
   train, model = config["training"], config["projection"]
+  contrastive = config["contrastive"]
+  if (not math.isfinite(contrastive["weight"]) or contrastive["weight"] < 0 or
+      not math.isfinite(contrastive["temperature"]) or contrastive["temperature"] <= 0 or
+      contrastive["direction"] != "image_to_audio" or
+      contrastive["positive_mode"] != "known_pairs" or
+      not isinstance(contrastive["gradient_diagnostics"], bool)):
+    raise ValueError("Invalid contrastive weight/temperature/direction/positive_mode/diagnostics")
   if (any(not isinstance(train[k], int) or train[k] < 1
           for k in ("batch_size", "epochs", "num_threads")) or
       not isinstance(train["seed"], int) or not 0 <= train["seed"] < 2**32 or

@@ -1,0 +1,26 @@
+{
+  "mappings": {
+    "Amusing": [],
+    "Annoying": [],
+    "Anxious, tense": [],
+    "Beautiful": [],
+    "Calm, relaxing, serene": [
+      "relaxing",
+      "calm"
+    ],
+    "Dreamy": [],
+    "Energizing, pump-up": [
+      "energetic"
+    ],
+    "Indignant, defiant": [],
+    "Joyful, cheerful": [
+      "happy"
+    ],
+    "Sad, depressing": [
+      "sad"
+    ],
+    "Scary, fearful": [],
+    "Triumphant, heroic": []
+  },
+  "rule": "Conservative explicit mood proxies; unsupported emotions remain unmapped; no Test tuning"
+}

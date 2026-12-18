@@ -22,12 +22,16 @@ LOG = logging.getLogger(__name__)
 
 
 class CachedPairs(Dataset):
-  def __init__(self, image, audio, split, target_normalization):
+  def __init__(self, image, audio, split, target_normalization, contrastive=False):
     self.image, self.audio = image, audio
     self.pairs = [p for p in image.pairs if p.split == split]
     self.target_normalization = target_normalization
     if not self.pairs:
       raise ValueError(f"No {split} pairs; supply independent train/val/test groups")
+    self.positive_index = None
+    if contrastive:
+      from .contrastive import KnownPairs
+      self.positive_index = KnownPairs.from_caches(image, audio, split)
 
   def __len__(self):
     return len(self.pairs)
@@ -38,7 +42,8 @@ class CachedPairs(Dataset):
     target = self.target(index)
     if image.shape != (self.image.manifest["contract"]["dimension"],):
       raise ValueError("Cached image dimension does not match encoder contract")
-    return torch.from_numpy(image.copy()), target
+    values = torch.from_numpy(image.copy()), target
+    return (*values, index) if self.positive_index is not None else values
 
   def target(self, index):
     pair = self.pairs[index]
@@ -86,12 +91,37 @@ def restore_rng(state, device):
 def epoch_metrics(model, loader, config, device, optimizer=None):
   model.train(optimizer is not None)
   totals = np.zeros(4, dtype=np.float64)
+  settings = config.get("contrastive", {})
+  weight = settings.get("weight", 0.)
+  extended = weight > 0 or settings.get("gradient_diagnostics", False)
+  contrastive_sum = 0.
+  batch_diagnostics = {}
+  gradient_diagnostics = {}
   count = 0
   with torch.set_grad_enabled(optimizer is not None):
-    for x, y in loader:
+    for batch_index, batch in enumerate(loader):
+      x, y = batch[:2]
       x, y = x.to(device), y.to(device)
       predicted = normalized_output(model(x), config["training_output_normalization"])
       terms = loss_terms(predicted, y, config["loss"])
+      ctr = None
+      if weight > 0:
+        from .contrastive import multi_positive_loss
+        if len(batch) != 3 or loader.dataset.positive_index is None:
+          raise ValueError("Contrastive training requires split-local pair identities")
+        first, mask = loader.dataset.positive_index.batch(batch[2].tolist())
+        ctr, diagnostic = multi_positive_loss(predicted, y, first, mask, settings["temperature"])
+        terms = (terms[0] + weight * ctr, *terms[1:])
+        contrastive_sum += ctr.detach().sum().item()
+        for name, value in diagnostic.items():
+          batch_diagnostics[name] = batch_diagnostics.get(name, 0.) + value * len(x)
+      if optimizer is not None and batch_index == 0 and settings.get("gradient_diagnostics", False):
+        from .contrastive import parameter_gradient_norms
+        gradient_diagnostics = parameter_gradient_norms(
+            {"mse": terms[1], "cosine": terms[2],
+             "contrastive": ctr if ctr is not None else predicted.sum(dim=-1) * 0.},
+            model.parameters(), {"mse": config["loss"]["mse_weight"],
+                                 "cosine": config["loss"]["cosine_weight"], "contrastive": weight})
       if not all(torch.isfinite(t).all().item() for t in terms):
         raise ValueError("Nonfinite training/validation loss")
       if optimizer is not None:
@@ -104,6 +134,13 @@ def epoch_metrics(model, loader, config, device, optimizer=None):
                      (totals / count).tolist()))
   metrics["norm_rmse"] = float(np.sqrt(metrics["norm_squared_error"]))
   metrics["cosine_similarity"] = 1 - metrics["cosine_loss"]
+  if extended:
+    metrics.update(contrastive_loss=contrastive_sum / count,
+        weighted_mse=config["loss"]["mse_weight"] * metrics["mse"],
+        weighted_cosine=config["loss"]["cosine_weight"] * metrics["cosine_loss"],
+        weighted_contrastive=weight * contrastive_sum / count,
+        reference_loss=metrics["mse"] + .1 * metrics["cosine_loss"],
+        **{k: v / count for k, v in batch_diagnostics.items()}, **gradient_diagnostics)
   return metrics
 
 
@@ -141,8 +178,9 @@ def train(image_dir, audio_dir, output_dir, config_file=None, overrides=None,
   cache_ids = {"image": image.manifest["fingerprint"], "audio": audio.manifest["fingerprint"]}
   if previous and previous["cache_ids"] != cache_ids:
     raise ValueError("Resume caches differ from checkpoint")
-  train_data = CachedPairs(image, audio, "train", config["target_normalization"])
-  val_data = CachedPairs(image, audio, "val", config["target_normalization"])
+  contrastive = config["contrastive"]["weight"] > 0
+  train_data = CachedPairs(image, audio, "train", config["target_normalization"], contrastive)
+  val_data = CachedPairs(image, audio, "val", config["target_normalization"], contrastive)
   settings = config["training"]
   seed = settings["seed"]
   os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
@@ -217,6 +255,8 @@ def train(image_dir, audio_dir, output_dir, config_file=None, overrides=None,
              **{"val_" + k: v for k, v in validation.items()},
              "learning_rate": optimizer.param_groups[0]["lr"],
              "seconds": time.perf_counter() - started, "is_best": improved}
+      if config["contrastive"]["gradient_diagnostics"]:
+        row["optimizer_steps"] = epoch * len(loader)
       history.append(row)
       # Local append-only logs precede all network/monitoring operations.
       import csv
@@ -255,4 +295,16 @@ def train(image_dir, audio_dir, output_dir, config_file=None, overrides=None,
   write_json(root / "summary.json", {"best_epoch": best_epoch, "best_val_loss": best_value,
       "last_epoch": checkpoint["epoch"], "status": "complete",
       "wandb_status": tracker.state["status"], "wandb_errors": len(tracker.state["errors"])})
+  if config["contrastive"]["gradient_diagnostics"]:
+    from .contrastive import KnownPairs
+    write_json(root / "contrastive_diagnostics.json", {
+        "settings": config["contrastive"],
+        "train_positives": KnownPairs.from_caches(image, audio, "train").summary(),
+        "val_positives": KnownPairs.from_caches(image, audio, "val").summary(),
+        "native_best_epoch": best_epoch,
+        "reference_min_epoch_diagnostic_only": min(history, key=lambda r: r["val_reference_loss"])["epoch"],
+        "selection": "native weighted Validation loss only; reference minimum does not reselect Best",
+        "validation_batches": "fixed pair order, shuffle=False, batch size from config; Val-only positives",
+        "retrieval_history": "batch-local diagnostic only for nonzero weight; fixed common gallery evaluated at Best",
+        "gradient_probe": "first training batch of each epoch; autograd.grad on the same forward; no extra optimizer step"})
   return root

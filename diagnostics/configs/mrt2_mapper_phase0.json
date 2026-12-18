@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "resource_dir": null,
+  "audio_cache": "outputs/projection/art2mus_20261109_v1/full/audio_cache",
+  "output_dir": "outputs/diagnostics/mrt2_mapper_phase0_01",
+  "report": "docs/mrt2_mapper_phase0_results_20261111.md",
+  "expected_sha256": {
+    "mapper.tflite": "2f9743cc8f121a588b69c7f4d79a2a4111ce81864cbde8830054cd5e97f3d717",
+    "text_encoder.tflite": "e1222e3418cbe8cc2623939571bae8e9ab6f0d511404b0d83da69f4e6e11b272",
+    "pretrained_vector_quantizer.tflite": "7a8a19e2119ad405818eae84a331a970f1a582b3389d4bfd27814f75b455a444"
+  },
+  "seeds": [0, 1, 42],
+  "texts": [
+    "soft jazz piano",
+    "lofi hip hop, mellow, slow tempo",
+    "ambient electronic, atmospheric",
+    "bright acoustic pop",
+    "classical piano, calm",
+    "energetic rock, electric guitar",
+    "orchestral, cinematic, dramatic",
+    "gentle acoustic guitar",
+    "upbeat electronic dance",
+    "minimal ambient, peaceful",
+    "funk, syncopated bass, lively drums",
+    "melancholic strings, slow tempo",
+    "heavy metal, distorted guitar, fast tempo",
+    "reggae, relaxed groove, warm bass",
+    "solo flute, delicate, quiet"
+  ],
+  "teacher_samples_per_split": 8,
+  "latency_warm_repeats": 10,
+  "equivalence_atol": 0.000001,
+  "equivalence_rtol": 0.000001,
+  "input_space": "musiccoca_text_raw",
+  "scale_factors": [0.5, 2.0]
+}

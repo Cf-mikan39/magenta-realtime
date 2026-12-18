@@ -1,0 +1,518 @@
+{
+  "schema": 1,
+  "train_metadata_sha": "2d6ea827955cd18d1d6ef96115aa919ae9254a2d77e9dbace8c076191d8df84c",
+  "classes": [
+    "accordion",
+    "acousticbassguitar",
+    "acousticguitar",
+    "bass",
+    "beat",
+    "bell",
+    "bongo",
+    "brass",
+    "cello",
+    "clarinet",
+    "classicalguitar",
+    "computer",
+    "doublebass",
+    "drummachine",
+    "drums",
+    "electricguitar",
+    "electricpiano",
+    "flute",
+    "guitar",
+    "harmonica",
+    "harp",
+    "horn",
+    "keyboard",
+    "oboe",
+    "orchestra",
+    "organ",
+    "pad",
+    "percussion",
+    "piano",
+    "pipeorgan",
+    "rhodes",
+    "sampler",
+    "saxophone",
+    "strings",
+    "synthesizer",
+    "trombone",
+    "trumpet",
+    "viola",
+    "violin",
+    "voice"
+  ],
+  "metadata_sha": "7d02204c6451b5615e2968ec6364bbae3b915c886e608f05f00d3a38dc5177c4",
+  "mappings": {
+    "Accordion": {
+      "labels": [
+        "accordion"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Acoustic guitar": {
+      "labels": [
+        "acousticguitar"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Alto saxophone": {
+      "labels": [
+        "saxophone"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Bagpipes": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Banjo": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Bass (instrument role)": {
+      "labels": [
+        "bass"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Bass drum": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Bass guitar": {
+      "labels": [
+        "bass"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Bassoon": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Brass instrument": {
+      "labels": [
+        "brass"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Cello": {
+      "labels": [
+        "cello"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Change ringing (campanology)": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Chime": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Choir": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Church bell": {
+      "labels": [
+        "bell"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Clarinet": {
+      "labels": [
+        "clarinet"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Clavinet": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Cowbell": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Crash cymbal": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Cymbal": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Didgeridoo": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Double bass": {
+      "labels": [
+        "doublebass"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Drum": {
+      "labels": [
+        "drums"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Drum kit": {
+      "labels": [
+        "drums"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Drum machine": {
+      "labels": [
+        "drummachine"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Electric guitar": {
+      "labels": [
+        "electricguitar"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Electric piano": {
+      "labels": [
+        "electricpiano"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Electronic organ": {
+      "labels": [
+        "organ"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Flute": {
+      "labels": [
+        "flute"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "French horn": {
+      "labels": [
+        "horn"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Glockenspiel": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Gong": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Hammond organ": {
+      "labels": [
+        "organ"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Harmonica": {
+      "labels": [
+        "harmonica"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Harp": {
+      "labels": [
+        "harp"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Harpsichord": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Hi-hat": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Jingle bell": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Mandolin": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Maraca": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Marimba, xylophone": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Mellotron": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Oboe": {
+      "labels": [
+        "oboe"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Orchestra": {
+      "labels": [
+        "orchestra"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Organ": {
+      "labels": [
+        "organ"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Percussion": {
+      "labels": [
+        "percussion"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Piano": {
+      "labels": [
+        "piano"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Pizzicato": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Rattle (instrument)": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Rhodes piano": {
+      "labels": [
+        "rhodes"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Rimshot": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Sampler": {
+      "labels": [
+        "sampler"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Saxophone": {
+      "labels": [
+        "saxophone"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Scratching (performance technique)": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Shofar": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Singing bowl": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Sitar": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Snare drum": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Soprano saxophone": {
+      "labels": [
+        "saxophone"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Steel guitar, slide guitar": {
+      "labels": [
+        "guitar"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Steelpan": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "String section": {
+      "labels": [
+        "strings"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Strum": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Synthesizer": {
+      "labels": [
+        "synthesizer"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Tabla": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Tambourine": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Theremin": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Timpani": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Trombone": {
+      "labels": [
+        "trombone"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Trumpet": {
+      "labels": [
+        "trumpet"
+      ],
+      "relation": "exact_or_orthographic",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Tubular bells": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Tuning fork": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Ukulele": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Vibraphone": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Violin, fiddle": {
+      "labels": [
+        "violin"
+      ],
+      "relation": "broader_or_synonym",
+      "reason": "Predeclared from Train vocabulary and official classes; no Test predictions used"
+    },
+    "Wind chime": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Wood block": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    },
+    "Zither": {
+      "labels": [],
+      "relation": "unsupported",
+      "reason": "No unambiguous supported class; retain as unmapped"
+    }
+  },
+  "train_coverage": {
+    "vocabulary": 78,
+    "mapped_vocabulary": 36,
+    "annotation_occurrences": 25684,
+    "mapped_occurrences": 21611
+  },
+  "limitation": "Partial annotations; precision/F1 are annotation-agreement proxies, not exhaustive acoustic truth."
+}

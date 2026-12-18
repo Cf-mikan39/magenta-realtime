@@ -4,6 +4,10 @@
 
 # dev
 .venv/
+.venv*/
+__pycache__/
+.pytest_cache/
+.cache/
 node_modules/
 
 # artifacts
@@ -14,9 +18,67 @@ build/
 dist/
 docs/_build/
 outputs/
+wandb/
+.wandb/
+*.log
+*.log.*
+*.tmp
+*.part
+
+# Credentials and browser sessions (examples may be published).
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+cookies*.txt
+*credentials*.json
+*service-account*.json
+
+# Obtain model weights and datasets separately.
+/models/
+/checkpoints/
+/resources/
+/dataset/
+/datasets/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tflite
+*.onnx
+*.npz
+*.pkl
+*.pickle
+
+# Private research notes and old-path compatibility links; excluded from Sphinx too.
+/docs/internal/
+/docs/*_20*.md
+/docs/projection_dataset_preparation.md
+
+# Frozen local settings stay unchanged; portable copies use *.example.json.
+/evaluation/h1/configs/benchmark.json
+/evaluation/h1/configs/models.json
+/evaluation/h1/metrics/configs/audio_metrics.json
+/evaluation/h1/metrics/metadata/asset_inventory.json
+/evaluation/h1/tag_review/audio_metrics_candidate_agents23.json
+/evaluation/h1_quality/config.json
+/evaluation/h3_runtime/gemini_pacing.json
+/projection/configs/direct_audio/museva/museva_audio_pipeline.json
+/projection/configs/direct_text/museva_phase1.json
+/projection/configs/direct_text/museva_phase2_pilot.json
+
+# Separate upstream checkout; avoid accidentally committing a nested repository.
+/third_party/*
+!/third_party/README.md
 
 # agentic
 AGENTS.md
+AGENTS[0-9]*.md
+.agents/
+.codex/
 .gemini/
 
 # IDE

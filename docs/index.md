@@ -28,6 +28,16 @@ Download them [here](https://magenta.withgoogle.com/mrt2).
 
 ## Repo Highlights
 
+```{toctree}
+:maxdepth: 1
+:caption: Linux Web UI fork
+guides/linux_web_ui
+guides/image_audio_projection
+guides/audio_embedding_baseline
+guides/model_resources
+guides/research_tools
+```
+
 - `magenta_rt/` — Python inference library (JAX / MLX backends).
 - `cpp/` — C++ inference library (`magentart::core`).
 - `examples/mrt2/auv3/` — macOS AUv3 plugin for DAW users.

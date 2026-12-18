@@ -1,0 +1,41 @@
+{
+  "schema": "museva_direct_text_v1",
+  "dataset_root": "/path/to/workspace/dataset/muse_va/extracted",
+  "expected_counts": {
+    "train": 5004,
+    "valid": 625,
+    "test": 625
+  },
+  "output": "outputs/projection/museva_direct_text_phase1_01",
+  "report": "docs/museva_direct_text_phase1_results_20261111.md",
+  "cache_root": null,
+  "python": {
+    "mrt2": "../.venv/bin/python",
+    "projection": "../.venv-projection/bin/python",
+    "plot": "../.venv-diagnostics-plot/bin/python"
+  },
+  "configs": {
+    "clip": "projection/configs/direct_text/museva_tags_clip.json",
+    "imagebind": "projection/configs/direct_text/museva_tags_imagebind.json"
+  },
+  "models": {
+    "musiccoca": "/path/to/mrt2-assets/resources/musiccoca",
+    "clip": "../models/CLIP/clip-vit-base-patch32",
+    "imagebind": "../models/ImageBind/imagebind_huge.pth"
+  },
+  "expected_sha256": {
+    "mapper.tflite": "2f9743cc8f121a588b69c7f4d79a2a4111ce81864cbde8830054cd5e97f3d717",
+    "text_encoder.tflite": "e1222e3418cbe8cc2623939571bae8e9ab6f0d511404b0d83da69f4e6e11b272",
+    "pretrained_vector_quantizer.tflite": "7a8a19e2119ad405818eae84a331a970f1a582b3389d4bfd27814f75b455a444"
+  },
+  "image_device": "cuda",
+  "training_device": "cuda",
+  "evaluation_device": "cpu",
+  "cache_batch_size": 16,
+  "mapper_seed": 0,
+  "mapper_output": "unit",
+  "shuffle_seed": 42,
+  "latency_repeats": 10,
+  "latency_timeout_seconds": 300,
+  "verify_image_pixels": true
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "h1_local_vlm_first5_v1",
+  "enabled": true,
+  "methods": ["V2", "V3"],
+  "max_fields": 5,
+  "archive_root": "outputs/evaluation/h1_local_first5_amendments_20261208_01",
+  "id": "local_vlm_first5_nonempty_fields_v1",
+  "scope": "All Gemma and Qwen Test responses exceeding five comma-separated fields, including future responses",
+  "ordering": "Keep the first five non-empty stripped fields in their original order; select before existing deduplication; never backfill",
+  "valid_outputs": "Keep already-valid raw text unchanged",
+  "other_format_errors": "Stop; do not repair or regenerate",
+  "disclosure": "User-authorized extension of the Gemini first-five amendment to Gemma and Qwen after observing one Gemma format violation and before Test music generation or metric results"
+}

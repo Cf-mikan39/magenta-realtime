@@ -1,0 +1,17 @@
+{
+  "schema": "museva_direct_text_v1",
+  "output_space": "musiccoca_text_raw",
+  "teacher": {
+    "version": 1, "source": "music_tags", "variant": "full",
+    "preprocess": "strip outer whitespace only; preserve order/case",
+    "encoder": "lowercase; SentencePiece; SOS=1 + first127 body tokens; pad0 to128",
+    "normalization": "none", "use_mapper": false
+  },
+  "image_encoder": "imagebind",
+  "target_normalization": "raw",
+  "training_output_normalization": "none",
+  "projection": {"hidden_dim": 1024, "activation": "gelu", "dropout": 0.1, "layer_norm": false, "output_dim": 768},
+  "loss": {"mse_weight": 1.0, "cosine_weight": 0.1, "norm_weight": 0.0},
+  "training": {"optimizer": "adamw", "learning_rate": 0.0001, "weight_decay": 0.0001, "batch_size": 64, "epochs": 50, "patience": 10, "seed": 42, "num_threads": 4},
+  "wandb": {"enabled": true, "project": "mrt2-image-text-projection", "entity": null, "name": "museva_T1_imagebind_seed42", "group": "museva_T1_raw_text_seed42_v1", "tags": ["MUSE-VA", "T1", "Direct-Text", "ImageBind", "seed42"], "mode": "online", "log_model": false, "resume": "new"}
+}

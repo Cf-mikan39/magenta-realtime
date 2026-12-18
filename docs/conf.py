@@ -46,6 +46,10 @@ exclude_patterns = [
     'Thumbs.db',
     '.DS_Store',
     'README.md',
+    'internal',
+    'internal/**',
+    '*_20*.md',
+    'projection_dataset_preparation.md',
 ]
 
 # -- Options for HTML output -------------------------------------------------
